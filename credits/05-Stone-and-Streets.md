@@ -1,0 +1,139 @@
+# 05 Stone and Streets
+
+131 materials for outdoor scenes. This independent compilation uses [Poly Haven](https://polyhaven.com/license) assets. The downloadable assets are licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Creator and original asset links are listed below and in the accompanying JSON catalog.
+
+Each folder has three JPEGs encoded from 1K source maps. Use color.jpg as sRGB, normal.jpg as a linear OpenGL tangent-space normal map, and arm.jpg as a linear packed map. Red stores ambient occlusion, green roughness, and blue metalness. The source pages offer additional formats and resolutions.
+
+## Credits
+
+- [Aerial Asphalt 01](https://polyhaven.com/a/aerial_asphalt_01) by Rob Tuytel
+- [Aerial Grass Rock](https://polyhaven.com/a/aerial_grass_rock) by Rob Tuytel
+- [Aerial Rocks 01](https://polyhaven.com/a/aerial_rocks_01) by Rob Tuytel
+- [Aerial Rocks 02](https://polyhaven.com/a/aerial_rocks_02) by Rob Tuytel
+- [Aerial Rocks 04](https://polyhaven.com/a/aerial_rocks_04) by Rob Tuytel
+- [Asphalt 01](https://polyhaven.com/a/asphalt_01) by Dario Barresi, Charlotte Baglioni
+- [Asphalt 03](https://polyhaven.com/a/asphalt_03) by Dario Barresi, Charlotte Baglioni
+- [Asphalt 05](https://polyhaven.com/a/asphalt_05) by Amal Kumar
+- [Asphalt 06](https://polyhaven.com/a/asphalt_06) by Jan Martens
+- [Asphalt 07](https://polyhaven.com/a/asphalt_07) by Charlotte Baglioni
+- [Asphalt Floor](https://polyhaven.com/a/asphalt_floor) by eye-candy.xyz
+- [Asphalt Pit Lane](https://polyhaven.com/a/asphalt_pit_lane) by Dimitrios Savva
+- [Asphalt Track](https://polyhaven.com/a/asphalt_track) by Dimitrios Savva
+- [Bicolour Gravel](https://polyhaven.com/a/bicolour_gravel) by Dimitrios Savva
+- [Brick Gravel](https://polyhaven.com/a/brick_gravel) by Dimitrios Savva
+- [Brick Pavement](https://polyhaven.com/a/brick_pavement) by Charlotte Baglioni
+- [Clean Asphalt](https://polyhaven.com/a/clean_asphalt) by Dimitrios Savva
+- [Clean Pebbles](https://polyhaven.com/a/clean_pebbles) by Dario Barresi, Charlotte Baglioni
+- [Cliff Side](https://polyhaven.com/a/cliff_side) by James Ray Cock, Jenelle van Heerden, Dario Barresi
+- [Coast Sand 03](https://polyhaven.com/a/coast_sand_03) by Rob Tuytel
+- [Coast Sand 05](https://polyhaven.com/a/coast_sand_05) by Rob Tuytel, Dario Barresi
+- [Coast Sand Rocks 02](https://polyhaven.com/a/coast_sand_rocks_02) by Rob Tuytel
+- [Cobblestone 01](https://polyhaven.com/a/cobblestone_01) by Rob Tuytel
+- [Cobblestone 02](https://polyhaven.com/a/cobblestone_02) by Amal Kumar
+- [Cobblestone 03](https://polyhaven.com/a/cobblestone_03) by Charlotte Baglioni
+- [Cobblestone 04](https://polyhaven.com/a/cobblestone_04) by Charlotte Baglioni
+- [Cobblestone 05](https://polyhaven.com/a/cobblestone_05) by Rob Tuytel
+- [Cobblestone Color](https://polyhaven.com/a/cobblestone_color) by Rob Tuytel
+- [Cobblestone Embedded Asphalt](https://polyhaven.com/a/cobblestone_embedded_asphalt) by Amal Kumar
+- [Cobblestone Floor 001](https://polyhaven.com/a/cobblestone_floor_001) by Rob Tuytel
+- [Cobblestone Floor 01](https://polyhaven.com/a/cobblestone_floor_01) by Rob Tuytel
+- [Cobblestone Floor 02](https://polyhaven.com/a/cobblestone_floor_02) by Rob Tuytel
+- [Cobblestone Floor 03](https://polyhaven.com/a/cobblestone_floor_03) by Rob Tuytel
+- [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) by Rob Tuytel
+- [Cobblestone Floor 05](https://polyhaven.com/a/cobblestone_floor_05) by Rob Tuytel
+- [Cobblestone Floor 06](https://polyhaven.com/a/cobblestone_floor_06) by Amal Kumar
+- [Cobblestone Floor 07](https://polyhaven.com/a/cobblestone_floor_07) by Rob Tuytel
+- [Cobblestone Floor 08](https://polyhaven.com/a/cobblestone_floor_08) by Rob Tuytel
+- [Cobblestone Floor 09](https://polyhaven.com/a/cobblestone_floor_09) by Charlotte Baglioni
+- [Cobblestone Floor 13](https://polyhaven.com/a/cobblestone_floor_13) by Rob Tuytel
+- [Cobblestone Large 01](https://polyhaven.com/a/cobblestone_large_01) by Rob Tuytel
+- [Cobblestone Pavement](https://polyhaven.com/a/cobblestone_pavement) by Charlotte Baglioni
+- [Cobblestone Square](https://polyhaven.com/a/cobblestone_square) by Rob Tuytel
+- [Concrete Pavement 02](https://polyhaven.com/a/concrete_pavement_02) by Charlotte Baglioni
+- [Coral Gravel](https://polyhaven.com/a/coral_gravel) by Rob Tuytel
+- [Coral Ground 02](https://polyhaven.com/a/coral_ground_02) by Rob Tuytel
+- [Dark Rock](https://polyhaven.com/a/dark_rock) by Amal Kumar
+- [Dark Rock 02](https://polyhaven.com/a/dark_rock_02) by Amal Kumar
+- [Defense Wall 02](https://polyhaven.com/a/defense_wall_02) by Rob Tuytel
+- [Dry River Pebbles](https://polyhaven.com/a/dry_river_pebbles) by Amal Kumar
+- [Dry Riverbed Rock](https://polyhaven.com/a/dry_riverbed_rock) by Amal Kumar
+- [Floor Pattern 01](https://polyhaven.com/a/floor_pattern_01) by Rob Tuytel
+- [Floor Pattern 02](https://polyhaven.com/a/floor_pattern_02) by Rob Tuytel
+- [Flower Scattered Asphalt](https://polyhaven.com/a/flower_scattered_asphalt) by Dimitrios Savva
+- [Flower Scattered Gravel](https://polyhaven.com/a/flower_scattered_gravel) by Dimitrios Savva
+- [Forest Ground 04](https://polyhaven.com/a/forest_ground_04) by Rob Tuytel, Rico Cilliers
+- [Ganges River Pebbles](https://polyhaven.com/a/ganges_river_pebbles) by Amal Kumar
+- [Grass Concrete Pavement](https://polyhaven.com/a/grass_concrete_pavement) by Charlotte Baglioni
+- [Grassy Cobblestone](https://polyhaven.com/a/grassy_cobblestone) by Dario Barresi, Charlotte Baglioni
+- [Gravel Floor](https://polyhaven.com/a/gravel_floor) by Jenelle van Heerden, Matterfield
+- [Gravel Floor 02](https://polyhaven.com/a/gravel_floor_02) by Jenelle van Heerden, Dimitrios Savva
+- [Gravel Floor 04](https://polyhaven.com/a/gravel_floor_04) by Charlotte Baglioni
+- [Gravel Road](https://polyhaven.com/a/gravel_road) by Amal Kumar
+- [Gravel Stones](https://polyhaven.com/a/gravel_stones) by Amal Kumar
+- [Gravelly Sand](https://polyhaven.com/a/gravelly_sand) by Dario Barresi
+- [Gray Rocks](https://polyhaven.com/a/gray_rocks) by Dimitrios Savva
+- [Leaf Scattered Gravel](https://polyhaven.com/a/leaf_scattered_gravel) by Dimitrios Savva
+- [Lichen Rock](https://polyhaven.com/a/lichen_rock) by Rico Cilliers
+- [Marble Cliff 01](https://polyhaven.com/a/marble_cliff_01) by Amal Kumar
+- [Marble Cliff 02](https://polyhaven.com/a/marble_cliff_02) by Amal Kumar
+- [Marble Cliff 03](https://polyhaven.com/a/marble_cliff_03) by Amal Kumar
+- [Marble Cliff 04](https://polyhaven.com/a/marble_cliff_04) by Amal Kumar
+- [Marble Cliff 05](https://polyhaven.com/a/marble_cliff_05) by Amal Kumar
+- [Marble Cliff 06](https://polyhaven.com/a/marble_cliff_06) by Amal Kumar
+- [Marble Rock 01](https://polyhaven.com/a/marble_rock_01) by Amal Kumar
+- [Marble Rock 02](https://polyhaven.com/a/marble_rock_02) by Amal Kumar
+- [Marble Rock 03](https://polyhaven.com/a/marble_rock_03) by Amal Kumar
+- [Mossy Cobblestone](https://polyhaven.com/a/mossy_cobblestone) by Sơn Nguyễn
+- [Mossy Rock](https://polyhaven.com/a/mossy_rock) by Rob Tuytel
+- [Multicolored Pebble Floor](https://polyhaven.com/a/multicolored_pebble_floor) by Dimitrios Savva
+- [Patterned Cobblestone](https://polyhaven.com/a/patterned_cobblestone) by Rob Tuytel
+- [Patterned Cobblestone 02](https://polyhaven.com/a/patterned_cobblestone_02) by Rob Tuytel
+- [Pavement 05](https://polyhaven.com/a/pavement_05) by Jan Burghardt
+- [Quarry Wall](https://polyhaven.com/a/quarry_wall) by Dimitrios Savva
+- [Red Laterite Soil Stones](https://polyhaven.com/a/red_laterite_soil_stones) by Amal Kumar
+- [River Small Rocks](https://polyhaven.com/a/river_small_rocks) by Rob Tuytel, Rico Cilliers
+- [Road Damaged](https://polyhaven.com/a/road_damaged) by Dimitrios Savva
+- [Road Damaged 2](https://polyhaven.com/a/road_damaged_2) by Dimitrios Savva
+- [Road Damaged Clean](https://polyhaven.com/a/road_damaged_clean) by Dimitrios Savva
+- [Rock 01](https://polyhaven.com/a/rock_01) by Rob Tuytel
+- [Rock 04](https://polyhaven.com/a/rock_04) by Rob Tuytel
+- [Rock 05](https://polyhaven.com/a/rock_05) by Rob Tuytel
+- [Rock 06](https://polyhaven.com/a/rock_06) by Rob Tuytel
+- [Rock 08](https://polyhaven.com/a/rock_08) by Rob Tuytel
+- [Rock 2](https://polyhaven.com/a/rock_2) by Rob Tuytel
+- [Rock 3](https://polyhaven.com/a/rock_3) by Rob Tuytel
+- [Rock Boulder Cracked](https://polyhaven.com/a/rock_boulder_cracked) by Dario Barresi, Dimitrios Savva
+- [Rock Boulder Dry](https://polyhaven.com/a/rock_boulder_dry) by Dimitrios Savva, Rico Cilliers
+- [Rock Embedded Concrete](https://polyhaven.com/a/rock_embedded_concrete) by Dimitrios Savva
+- [Rock Embedded Floor](https://polyhaven.com/a/rock_embedded_floor) by Dimitrios Savva
+- [Rock Face](https://polyhaven.com/a/rock_face) by Greg Zaal, Dario Barresi
+- [Rock Face 03](https://polyhaven.com/a/rock_face_03) by Dario Barresi, Rico Cilliers
+- [Rock Face 04](https://polyhaven.com/a/rock_face_04) by Dimitrios Savva
+- [Rock Ground](https://polyhaven.com/a/rock_ground) by Rob Tuytel
+- [Rock Ground 02](https://polyhaven.com/a/rock_ground_02) by Rob Tuytel
+- [Rock Pitted Mossy](https://polyhaven.com/a/rock_pitted_mossy) by Dimitrios Savva, Rico Cilliers
+- [Rock Surface](https://polyhaven.com/a/rock_surface) by Amal Kumar
+- [Rock Wall 02](https://polyhaven.com/a/rock_wall_02) by Rob Tuytel
+- [Rocks Ground 01](https://polyhaven.com/a/rocks_ground_01) by Rob Tuytel
+- [Rocks Ground 02](https://polyhaven.com/a/rocks_ground_02) by Rob Tuytel
+- [Rocks Ground 03](https://polyhaven.com/a/rocks_ground_03) by Rob Tuytel
+- [Rocks Ground 04](https://polyhaven.com/a/rocks_ground_04) by Rob Tuytel
+- [Rocks Ground 05](https://polyhaven.com/a/rocks_ground_05) by Rob Tuytel
+- [Rocks Ground 06](https://polyhaven.com/a/rocks_ground_06) by Rob Tuytel
+- [Rocky Gravel](https://polyhaven.com/a/rocky_gravel) by Dario Barresi, Dimitrios Savva
+- [Rocky Terrain](https://polyhaven.com/a/rocky_terrain) by Amal Kumar
+- [Rocky Terrain 03](https://polyhaven.com/a/rocky_terrain_03) by Amal Kumar
+- [Rocky Trail](https://polyhaven.com/a/rocky_trail) by Amal Kumar
+- [Sandy Gravel](https://polyhaven.com/a/sandy_gravel) by Charlotte Baglioni
+- [Sandy Gravel 02](https://polyhaven.com/a/sandy_gravel_02) by Dario Barresi
+- [Seaside Rock](https://polyhaven.com/a/seaside_rock) by Dimitrios Savva
+- [Slate Floor 02](https://polyhaven.com/a/slate_floor_02) by Dimitrios Savva
+- [Square Cobblestone](https://polyhaven.com/a/square_cobblestone) by Sơn Nguyễn
+- [Stone Embedded Concrete](https://polyhaven.com/a/stone_embedded_concrete) by Dimitrios Savva
+- [Stone Floor](https://polyhaven.com/a/stone_floor) by Dimitrios Savva
+- [Stone Pathway 02](https://polyhaven.com/a/stone_pathway_02) by Amal Kumar
+- [Tarred Gravel](https://polyhaven.com/a/tarred_gravel) by Dimitrios Savva
+- [Terrain Red 01](https://polyhaven.com/a/terrain_red_01) by Rob Tuytel
+- [Tiger Rock](https://polyhaven.com/a/tiger_rock) by Dario Barresi
+- [Worn Asphalt](https://polyhaven.com/a/worn_asphalt) by Amal Kumar
+- [Worn Rock Natural 01](https://polyhaven.com/a/worn_rock_natural_01) by Rob Tuytel, Dimitrios Savva

@@ -1,0 +1,4511 @@
+[
+  {
+    "id": "aerial_asphalt_01",
+    "name": "Aerial Asphalt 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/aerial_asphalt_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_asphalt_01/color.jpg",
+      "surfaces/aerial_asphalt_01/normal.jpg",
+      "surfaces/aerial_asphalt_01/arm.jpg"
+    ],
+    "bytes": 1042955,
+    "tags": [
+      "asphalt",
+      "outdoor",
+      "floor",
+      "road",
+      "man made",
+      "aerial",
+      "road",
+      "flat",
+      "cracked"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_grass_rock",
+    "name": "Aerial Grass Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_grass_rock/color.jpg",
+      "surfaces/aerial_grass_rock/normal.jpg",
+      "surfaces/aerial_grass_rock/arm.jpg"
+    ],
+    "bytes": 1392273,
+    "tags": [
+      "terrain",
+      "rock",
+      "outdoor",
+      "natural",
+      "aerial",
+      "moss",
+      "grass",
+      "cliff",
+      "cave",
+      "rock face"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_rocks_01",
+    "name": "Aerial Rocks 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/aerial_rocks_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_rocks_01/color.jpg",
+      "surfaces/aerial_rocks_01/normal.jpg",
+      "surfaces/aerial_rocks_01/arm.jpg"
+    ],
+    "bytes": 1938551,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "rocks",
+      "moss",
+      "cliff",
+      "rock face",
+      "cave"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_rocks_02",
+    "name": "Aerial Rocks 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/aerial_rocks_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_rocks_02/color.jpg",
+      "surfaces/aerial_rocks_02/normal.jpg",
+      "surfaces/aerial_rocks_02/arm.jpg"
+    ],
+    "bytes": 1710393,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "rocks",
+      "rough",
+      "moss",
+      "cliff",
+      "rock face",
+      "cave"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_rocks_04",
+    "name": "Aerial Rocks 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/aerial_rocks_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_rocks_04/color.jpg",
+      "surfaces/aerial_rocks_04/normal.jpg",
+      "surfaces/aerial_rocks_04/arm.jpg"
+    ],
+    "bytes": 1824179,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "rough",
+      "rocks",
+      "moss",
+      "cliff",
+      "rock face",
+      "cave"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_01",
+    "name": "Asphalt 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_01",
+    "creator": "Dario Barresi, Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_01/color.jpg",
+      "surfaces/asphalt_01/normal.jpg",
+      "surfaces/asphalt_01/arm.jpg"
+    ],
+    "bytes": 1427227,
+    "tags": [
+      "asphalt",
+      "floor",
+      "outdoor",
+      "road",
+      "rough",
+      "dirty",
+      "asphalt",
+      "road",
+      "worn"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_03",
+    "name": "Asphalt 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "creator": "Dario Barresi, Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_03/color.jpg",
+      "surfaces/asphalt_03/normal.jpg",
+      "surfaces/asphalt_03/arm.jpg"
+    ],
+    "bytes": 1225449,
+    "tags": [
+      "outdoor",
+      "man made",
+      "dirty",
+      "road",
+      "asphalt",
+      "rough",
+      "worn",
+      "dirty",
+      "floor",
+      "road",
+      "asphalt",
+      "city",
+      "urban"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_05",
+    "name": "Asphalt 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_05",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_05/color.jpg",
+      "surfaces/asphalt_05/normal.jpg",
+      "surfaces/asphalt_05/arm.jpg"
+    ],
+    "bytes": 1505186,
+    "tags": [
+      "floor",
+      "asphalt",
+      "rough",
+      "floor",
+      "road",
+      "asphalt",
+      "coarse",
+      "brown",
+      "street",
+      "roadway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_06",
+    "name": "Asphalt 06",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_06",
+    "creator": "Jan Martens",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_06/color.jpg",
+      "surfaces/asphalt_06/normal.jpg",
+      "surfaces/asphalt_06/arm.jpg"
+    ],
+    "bytes": 756818,
+    "tags": [
+      "asphalt",
+      "outdoor",
+      "floor",
+      "road",
+      "rough",
+      "dirty",
+      "scuffed",
+      "driveway texture",
+      "sidewalk",
+      "hard surface",
+      "handmade",
+      "raw"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_07",
+    "name": "Asphalt 07",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_07",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_07/color.jpg",
+      "surfaces/asphalt_07/normal.jpg",
+      "surfaces/asphalt_07/arm.jpg"
+    ],
+    "bytes": 1192871,
+    "tags": [
+      "floor",
+      "asphalt",
+      "man made",
+      "road",
+      "rough",
+      "weathered",
+      "asphalt",
+      "chipped",
+      "granular",
+      "abrasive",
+      "road",
+      "paving"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_floor",
+    "name": "Asphalt Floor",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_floor",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_floor/color.jpg",
+      "surfaces/asphalt_floor/normal.jpg",
+      "surfaces/asphalt_floor/arm.jpg"
+    ],
+    "bytes": 1610156,
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "clean",
+      "concrete",
+      "road",
+      "asphalt",
+      "plaster-concrete",
+      "flat",
+      "asphalt",
+      "brown",
+      "even",
+      "dry",
+      "smooth",
+      "ground"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_pit_lane",
+    "name": "Asphalt Pit Lane",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_pit_lane",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_pit_lane/color.jpg",
+      "surfaces/asphalt_pit_lane/normal.jpg",
+      "surfaces/asphalt_pit_lane/arm.jpg"
+    ],
+    "bytes": 1214192,
+    "tags": [
+      "floor",
+      "asphalt",
+      "road",
+      "asphalt",
+      "asphalt road",
+      "road",
+      "roadway",
+      "tarmac road",
+      "race track",
+      "pit lane"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_track",
+    "name": "Asphalt Track",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/asphalt_track",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_track/color.jpg",
+      "surfaces/asphalt_track/normal.jpg",
+      "surfaces/asphalt_track/arm.jpg"
+    ],
+    "bytes": 857607,
+    "tags": [
+      "asphalt",
+      "track",
+      "asphalt",
+      "racing",
+      "road",
+      "speedway",
+      "asphalt road",
+      "race track",
+      "tarmac road"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bicolour_gravel",
+    "name": "Bicolour Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/bicolour_gravel",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bicolour_gravel/color.jpg",
+      "surfaces/bicolour_gravel/normal.jpg",
+      "surfaces/bicolour_gravel/arm.jpg"
+    ],
+    "bytes": 1919174,
+    "tags": [
+      "floor",
+      "gravel",
+      "gravel",
+      "gravelly",
+      "driveway gravel",
+      "driveway stones",
+      "driveway",
+      "garden walkway",
+      "stones",
+      "garden path gravel"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brick_gravel",
+    "name": "Brick Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/brick_gravel",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brick_gravel/color.jpg",
+      "surfaces/brick_gravel/normal.jpg",
+      "surfaces/brick_gravel/arm.jpg"
+    ],
+    "bytes": 1761809,
+    "tags": [
+      "outdoor",
+      "gravel",
+      "brick",
+      "rough",
+      "uneven",
+      "brick",
+      "gravel",
+      "broken pieces",
+      "rubble",
+      "fragmented",
+      "crushed",
+      "aggregate",
+      "terracotta"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brick_pavement",
+    "name": "Brick Pavement",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/brick_pavement",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brick_pavement/color.jpg",
+      "surfaces/brick_pavement/normal.jpg",
+      "surfaces/brick_pavement/arm.jpg"
+    ],
+    "bytes": 1017819,
+    "tags": [
+      "brick",
+      "cobblestone",
+      "dirty",
+      "man made",
+      "road",
+      "brick",
+      "pavement",
+      "sidewalk",
+      "bricks",
+      "red brick",
+      "interlocking bricks",
+      "pavement patterned",
+      "patterned",
+      "interlocking",
+      "pavers",
+      "building",
+      "sidewalk texture"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "clean_asphalt",
+    "name": "Clean Asphalt",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/clean_asphalt",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/clean_asphalt/color.jpg",
+      "surfaces/clean_asphalt/normal.jpg",
+      "surfaces/clean_asphalt/arm.jpg"
+    ],
+    "bytes": 817112,
+    "tags": [
+      "floor",
+      "asphalt",
+      "rough",
+      "asphalt",
+      "grey",
+      "gray",
+      "course",
+      "gritty",
+      "fine-grained",
+      "road",
+      "asphalt road",
+      "roadway",
+      "tarmac road",
+      "tar"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "clean_pebbles",
+    "name": "Clean Pebbles",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/clean_pebbles",
+    "creator": "Dario Barresi, Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/clean_pebbles/color.jpg",
+      "surfaces/clean_pebbles/normal.jpg",
+      "surfaces/clean_pebbles/arm.jpg"
+    ],
+    "bytes": 1633985,
+    "tags": [
+      "rock",
+      "natural",
+      "outdoor",
+      "rock",
+      "gravel",
+      "pebbles",
+      "stones",
+      "uneven",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cliff_side",
+    "name": "Cliff Side",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cliff_side",
+    "creator": "James Ray Cock, Jenelle van Heerden, Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cliff_side/color.jpg",
+      "surfaces/cliff_side/normal.jpg",
+      "surfaces/cliff_side/arm.jpg"
+    ],
+    "bytes": 1101564,
+    "tags": [
+      "outdoor",
+      "rock",
+      "natural",
+      "cliff",
+      "rock face",
+      "rugged",
+      "eroded",
+      "boulder",
+      "landscape",
+      "mountain",
+      "terrain",
+      "orange",
+      "sediment",
+      "canyon"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_03",
+    "name": "Coast Sand 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/coast_sand_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_03/color.jpg",
+      "surfaces/coast_sand_03/normal.jpg",
+      "surfaces/coast_sand_03/arm.jpg"
+    ],
+    "bytes": 2027028,
+    "tags": [
+      "sand",
+      "terrain",
+      "rock",
+      "outdoor",
+      "natural",
+      "sand",
+      "pebbles",
+      "stones",
+      "beach",
+      "seaside",
+      "ocean",
+      "costal",
+      "brown",
+      "ground",
+      "gravel",
+      "dry",
+      "pathway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_05",
+    "name": "Coast Sand 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/coast_sand_05",
+    "creator": "Rob Tuytel, Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_05/color.jpg",
+      "surfaces/coast_sand_05/normal.jpg",
+      "surfaces/coast_sand_05/arm.jpg"
+    ],
+    "bytes": 1527120,
+    "tags": [
+      "sand",
+      "natural",
+      "terrain",
+      "dirty",
+      "rock",
+      "outdoor",
+      "aerial",
+      "costal",
+      "seaside",
+      "stones",
+      "ground",
+      "brown",
+      "gravel",
+      "beach",
+      "coastal",
+      "dirt",
+      "path",
+      "weathered",
+      "dirty"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_rocks_02",
+    "name": "Coast Sand Rocks 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/coast_sand_rocks_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_rocks_02/color.jpg",
+      "surfaces/coast_sand_rocks_02/normal.jpg",
+      "surfaces/coast_sand_rocks_02/arm.jpg"
+    ],
+    "bytes": 1425839,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "aerial",
+      "rock",
+      "grass",
+      "rock face",
+      "rock",
+      "moss",
+      "rough",
+      "uneven",
+      "weathered",
+      "stones",
+      "cliff",
+      "ground",
+      "seaside",
+      "coastal"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_01",
+    "name": "Cobblestone 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_01/color.jpg",
+      "surfaces/cobblestone_01/normal.jpg",
+      "surfaces/cobblestone_01/arm.jpg"
+    ],
+    "bytes": 1096551,
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "old",
+      "garden",
+      "moss"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_02",
+    "name": "Cobblestone 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_02/color.jpg",
+      "surfaces/cobblestone_02/normal.jpg",
+      "surfaces/cobblestone_02/arm.jpg"
+    ],
+    "bytes": 1266724,
+    "tags": [
+      "man made",
+      "floor",
+      "outdoor",
+      "cobblestone",
+      "cobblestone",
+      "path",
+      "footpath",
+      "stones",
+      "pebbles",
+      "dirty",
+      "walkway",
+      "garden walkway",
+      "outdoors",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_03",
+    "name": "Cobblestone 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_03",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_03/color.jpg",
+      "surfaces/cobblestone_03/normal.jpg",
+      "surfaces/cobblestone_03/arm.jpg"
+    ],
+    "bytes": 1357817,
+    "tags": [
+      "floor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "rough",
+      "weathered",
+      "concrete",
+      "cobblestone",
+      "walkway",
+      "pavement",
+      "outdoor",
+      "floor",
+      "outdoor flooring",
+      "pavement patterned"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_04",
+    "name": "Cobblestone 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_04",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_04/color.jpg",
+      "surfaces/cobblestone_04/normal.jpg",
+      "surfaces/cobblestone_04/arm.jpg"
+    ],
+    "bytes": 1242364,
+    "tags": [
+      "floor",
+      "man made",
+      "cobblestone",
+      "plaster-concrete",
+      "concrete",
+      "rough",
+      "concrete",
+      "uneven",
+      "weathered",
+      "exterior",
+      "cobblestone",
+      "paving",
+      "stonework",
+      "square",
+      "grid",
+      "weatherbeaten",
+      "coarse"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_05",
+    "name": "Cobblestone 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_05",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_05/color.jpg",
+      "surfaces/cobblestone_05/normal.jpg",
+      "surfaces/cobblestone_05/arm.jpg"
+    ],
+    "bytes": 999170,
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "road",
+      "cobblestone",
+      "cobblestone",
+      "old",
+      "garden",
+      "pathway",
+      "moss",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_color",
+    "name": "Cobblestone Color",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_color",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_color/color.jpg",
+      "surfaces/cobblestone_color/normal.jpg",
+      "surfaces/cobblestone_color/arm.jpg"
+    ],
+    "bytes": 1227525,
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "old",
+      "moss",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_embedded_asphalt",
+    "name": "Cobblestone Embedded Asphalt",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_embedded_asphalt/color.jpg",
+      "surfaces/cobblestone_embedded_asphalt/normal.jpg",
+      "surfaces/cobblestone_embedded_asphalt/arm.jpg"
+    ],
+    "bytes": 1417883,
+    "tags": [
+      "floor",
+      "man made",
+      "asphalt",
+      "rocks",
+      "asphalt",
+      "rocky",
+      "stone",
+      "coarse",
+      "gravelly",
+      "gravelly ground",
+      "gritty texture",
+      "rough",
+      "gravelly texture",
+      "rugged"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_001",
+    "name": "Cobblestone Floor 001",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_001",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_001/color.jpg",
+      "surfaces/cobblestone_floor_001/normal.jpg",
+      "surfaces/cobblestone_floor_001/arm.jpg"
+    ],
+    "bytes": 1375250,
+    "tags": [
+      "road",
+      "man made",
+      "outdoor",
+      "dirty",
+      "floor",
+      "cobblestone",
+      "cobblestone",
+      "mud",
+      "path",
+      "pathway",
+      "uneven",
+      "medieval"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_01",
+    "name": "Cobblestone Floor 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_01/color.jpg",
+      "surfaces/cobblestone_floor_01/normal.jpg",
+      "surfaces/cobblestone_floor_01/arm.jpg"
+    ],
+    "bytes": 1094327,
+    "tags": [
+      "outdoor",
+      "floor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "mud",
+      "path",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_02",
+    "name": "Cobblestone Floor 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_02/color.jpg",
+      "surfaces/cobblestone_floor_02/normal.jpg",
+      "surfaces/cobblestone_floor_02/arm.jpg"
+    ],
+    "bytes": 846093,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "cobblestone",
+      "cobblestone",
+      "plastered",
+      "cracked",
+      "fixed",
+      "smooth",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_03",
+    "name": "Cobblestone Floor 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_03/color.jpg",
+      "surfaces/cobblestone_floor_03/normal.jpg",
+      "surfaces/cobblestone_floor_03/arm.jpg"
+    ],
+    "bytes": 1024395,
+    "tags": [
+      "floor",
+      "outdoor",
+      "dirty",
+      "man made",
+      "cobblestone",
+      "cobblestone",
+      "plastered",
+      "mud",
+      "moss",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_04",
+    "name": "Cobblestone Floor 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_04/color.jpg",
+      "surfaces/cobblestone_floor_04/normal.jpg",
+      "surfaces/cobblestone_floor_04/arm.jpg"
+    ],
+    "bytes": 1315583,
+    "tags": [
+      "floor",
+      "outdoor",
+      "dirty",
+      "man made",
+      "cobblestone",
+      "cobblestone",
+      "moss",
+      "damp",
+      "wet"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_05",
+    "name": "Cobblestone Floor 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_05",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_05/color.jpg",
+      "surfaces/cobblestone_floor_05/normal.jpg",
+      "surfaces/cobblestone_floor_05/arm.jpg"
+    ],
+    "bytes": 875623,
+    "tags": [
+      "floor",
+      "outdoor",
+      "dirty",
+      "man made",
+      "road",
+      "cobblestone",
+      "cobblestone",
+      "uneven",
+      "old",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_06",
+    "name": "Cobblestone Floor 06",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_06",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_06/color.jpg",
+      "surfaces/cobblestone_floor_06/normal.jpg",
+      "surfaces/cobblestone_floor_06/arm.jpg"
+    ],
+    "bytes": 1096847,
+    "tags": [
+      "floor",
+      "cobblestone",
+      "man made",
+      "dirty",
+      "old",
+      "rough",
+      "weathered",
+      "dirty",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_07",
+    "name": "Cobblestone Floor 07",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_07",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_07/color.jpg",
+      "surfaces/cobblestone_floor_07/normal.jpg",
+      "surfaces/cobblestone_floor_07/arm.jpg"
+    ],
+    "bytes": 1043315,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "stacked",
+      "moss",
+      "old",
+      "damp",
+      "garden",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_08",
+    "name": "Cobblestone Floor 08",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_08/color.jpg",
+      "surfaces/cobblestone_floor_08/normal.jpg",
+      "surfaces/cobblestone_floor_08/arm.jpg"
+    ],
+    "bytes": 1355535,
+    "tags": [
+      "road",
+      "floor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "smooth",
+      "old",
+      "moss",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_09",
+    "name": "Cobblestone Floor 09",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_09",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_09/color.jpg",
+      "surfaces/cobblestone_floor_09/normal.jpg",
+      "surfaces/cobblestone_floor_09/arm.jpg"
+    ],
+    "bytes": 1083558,
+    "tags": [
+      "floor",
+      "cobblestone",
+      "weathered",
+      "uneven",
+      "floor",
+      "cobblestone",
+      "cobblestones",
+      "stone pavement",
+      "gritty",
+      "stones",
+      "pavement",
+      "pavement patterned",
+      "pattern"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_floor_13",
+    "name": "Cobblestone Floor 13",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_floor_13",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_floor_13/color.jpg",
+      "surfaces/cobblestone_floor_13/normal.jpg",
+      "surfaces/cobblestone_floor_13/arm.jpg"
+    ],
+    "bytes": 997205,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "farm",
+      "rural",
+      "old"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_large_01",
+    "name": "Cobblestone Large 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_large_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_large_01/color.jpg",
+      "surfaces/cobblestone_large_01/normal.jpg",
+      "surfaces/cobblestone_large_01/arm.jpg"
+    ],
+    "bytes": 1592845,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "road",
+      "cobblestone",
+      "cobblestone",
+      "farm",
+      "old",
+      "village",
+      "path",
+      "dry",
+      "mud"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_pavement",
+    "name": "Cobblestone Pavement",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_pavement",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_pavement/color.jpg",
+      "surfaces/cobblestone_pavement/normal.jpg",
+      "surfaces/cobblestone_pavement/arm.jpg"
+    ],
+    "bytes": 744007,
+    "tags": [
+      "floor",
+      "cobblestone",
+      "cobblestone",
+      "cobblestones",
+      "rocks",
+      "squares",
+      "stone slabs",
+      "stone pavement",
+      "grout lines",
+      "rough",
+      "weathered surface",
+      "weathered",
+      "uneven surface",
+      "sidewalk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cobblestone_square",
+    "name": "Cobblestone Square",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/cobblestone_square",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cobblestone_square/color.jpg",
+      "surfaces/cobblestone_square/normal.jpg",
+      "surfaces/cobblestone_square/arm.jpg"
+    ],
+    "bytes": 1303537,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "mud",
+      "moss",
+      "smooth"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "concrete_pavement_02",
+    "name": "Concrete Pavement 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/concrete_pavement_02/color.jpg",
+      "surfaces/concrete_pavement_02/normal.jpg",
+      "surfaces/concrete_pavement_02/arm.jpg"
+    ],
+    "bytes": 1307059,
+    "tags": [
+      "outdoor",
+      "road",
+      "cobblestone",
+      "concrete",
+      "sidewalk",
+      "urban",
+      "city",
+      "pavement",
+      "street",
+      "cityscape",
+      "infrastructure",
+      "walkway",
+      "sidewalk texture",
+      "footpath"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coral_gravel",
+    "name": "Coral Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/coral_gravel",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coral_gravel/color.jpg",
+      "surfaces/coral_gravel/normal.jpg",
+      "surfaces/coral_gravel/arm.jpg"
+    ],
+    "bytes": 1813278,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "gravel",
+      "coral",
+      "ground",
+      "stones",
+      "costal"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coral_ground_02",
+    "name": "Coral Ground 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/coral_ground_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coral_ground_02/color.jpg",
+      "surfaces/coral_ground_02/normal.jpg",
+      "surfaces/coral_ground_02/arm.jpg"
+    ],
+    "bytes": 1918479,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "coral",
+      "ground",
+      "costal",
+      "stones",
+      "ocean",
+      "gravel",
+      "debris",
+      "sandy",
+      "porous surface",
+      "dirt",
+      "reef",
+      "coastline"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dark_rock",
+    "name": "Dark Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/dark_rock",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dark_rock/color.jpg",
+      "surfaces/dark_rock/normal.jpg",
+      "surfaces/dark_rock/arm.jpg"
+    ],
+    "bytes": 913340,
+    "tags": [
+      "natural",
+      "outdoor",
+      "rock",
+      "uneven",
+      "rough",
+      "weathered",
+      "rock",
+      "fissured",
+      "cracked",
+      "craggy",
+      "striated",
+      "geological",
+      "rock formation",
+      "veined",
+      "stone"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dark_rock_02",
+    "name": "Dark Rock 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/dark_rock_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dark_rock_02/color.jpg",
+      "surfaces/dark_rock_02/normal.jpg",
+      "surfaces/dark_rock_02/arm.jpg"
+    ],
+    "bytes": 947660,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "rough",
+      "rock face",
+      "rock",
+      "weathered",
+      "fractured",
+      "stratified",
+      "craggy",
+      "striated",
+      "fissured",
+      "geological",
+      "veined",
+      "weathered rock"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "defense_wall_02",
+    "name": "Defense Wall 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/defense_wall_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/defense_wall_02/color.jpg",
+      "surfaces/defense_wall_02/normal.jpg",
+      "surfaces/defense_wall_02/arm.jpg"
+    ],
+    "bytes": 1727609,
+    "tags": [
+      "outdoor",
+      "wall",
+      "rock",
+      "man made",
+      "aerial",
+      "rough",
+      "wall",
+      "bricks",
+      "castle",
+      "fort"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_river_pebbles",
+    "name": "Dry River Pebbles",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/dry_river_pebbles",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_river_pebbles/color.jpg",
+      "surfaces/dry_river_pebbles/normal.jpg",
+      "surfaces/dry_river_pebbles/arm.jpg"
+    ],
+    "bytes": 1368321,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "river",
+      "rocks",
+      "pebbles",
+      "loose stones",
+      "loose rocks",
+      "rounded rocks",
+      "rounded pebbles",
+      "debris",
+      "riverbed"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_riverbed_rock",
+    "name": "Dry Riverbed Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/dry_riverbed_rock",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_riverbed_rock/color.jpg",
+      "surfaces/dry_riverbed_rock/normal.jpg",
+      "surfaces/dry_riverbed_rock/arm.jpg"
+    ],
+    "bytes": 1408852,
+    "tags": [
+      "floor",
+      "natural",
+      "terrain",
+      "rock",
+      "outdoor",
+      "rough",
+      "rock face",
+      "uneven",
+      "weathered",
+      "cracked",
+      "stone"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "floor_pattern_01",
+    "name": "Floor Pattern 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/floor_pattern_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/floor_pattern_01/color.jpg",
+      "surfaces/floor_pattern_01/normal.jpg",
+      "surfaces/floor_pattern_01/arm.jpg"
+    ],
+    "bytes": 724776,
+    "tags": [
+      "floor",
+      "road",
+      "outdoor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "cobblestone",
+      "moss",
+      "castle",
+      "fort",
+      "pavement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "floor_pattern_02",
+    "name": "Floor Pattern 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/floor_pattern_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/floor_pattern_02/color.jpg",
+      "surfaces/floor_pattern_02/normal.jpg",
+      "surfaces/floor_pattern_02/arm.jpg"
+    ],
+    "bytes": 1382806,
+    "tags": [
+      "floor",
+      "road",
+      "outdoor",
+      "man made",
+      "cobblestone",
+      "pavement",
+      "cobblestone",
+      "patterned stone",
+      "pavement patterned",
+      "pavers",
+      "decorative paving",
+      "historical style",
+      "sidewalk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "flower_scattered_asphalt",
+    "name": "Flower Scattered Asphalt",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/flower_scattered_asphalt",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/flower_scattered_asphalt/color.jpg",
+      "surfaces/flower_scattered_asphalt/normal.jpg",
+      "surfaces/flower_scattered_asphalt/arm.jpg"
+    ],
+    "bytes": 1418787,
+    "tags": [
+      "floor",
+      "asphalt",
+      "asphalt",
+      "asphalt road",
+      "petals",
+      "plant debris",
+      "outdoor",
+      "cracked",
+      "driveway",
+      "sticks",
+      "twigs",
+      "leaf litter"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "flower_scattered_gravel",
+    "name": "Flower Scattered Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/flower_scattered_gravel",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/flower_scattered_gravel/color.jpg",
+      "surfaces/flower_scattered_gravel/normal.jpg",
+      "surfaces/flower_scattered_gravel/arm.jpg"
+    ],
+    "bytes": 1822747,
+    "tags": [
+      "floor",
+      "gravel",
+      "gravel",
+      "stones",
+      "driveway gravel",
+      "gravelly ground",
+      "petals",
+      "scattered",
+      "scattered petals",
+      "jacaranda",
+      "driveway stones",
+      "scattered flowers",
+      "leaves",
+      "plant debris"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_ground_04",
+    "name": "Forest Ground 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_ground_04/color.jpg",
+      "surfaces/forest_ground_04/normal.jpg",
+      "surfaces/forest_ground_04/arm.jpg"
+    ],
+    "bytes": 1634326,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "rough",
+      "uneven",
+      "stones",
+      "ground",
+      "forest",
+      "dry",
+      "brown",
+      "gravel",
+      "rock",
+      "debris",
+      "nature",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "ganges_river_pebbles",
+    "name": "Ganges River Pebbles",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/ganges_river_pebbles",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/ganges_river_pebbles/color.jpg",
+      "surfaces/ganges_river_pebbles/normal.jpg",
+      "surfaces/ganges_river_pebbles/arm.jpg"
+    ],
+    "bytes": 1406097,
+    "tags": [
+      "natural",
+      "rock",
+      "outdoor",
+      "terrain",
+      "rough",
+      "uneven",
+      "rock",
+      "pebbles",
+      "pebble",
+      "scattered pebbles",
+      "scattered",
+      "river",
+      "pebbly",
+      "rocky",
+      "bumpy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "grass_concrete_pavement",
+    "name": "Grass Concrete Pavement",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/grass_concrete_pavement",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/grass_concrete_pavement/color.jpg",
+      "surfaces/grass_concrete_pavement/normal.jpg",
+      "surfaces/grass_concrete_pavement/arm.jpg"
+    ],
+    "bytes": 1606859,
+    "tags": [
+      "man made",
+      "outdoor",
+      "cobblestone",
+      "rough",
+      "uneven",
+      "weathered",
+      "old",
+      "discolored",
+      "grass",
+      "dead grass",
+      "dry",
+      "grey",
+      "pavement",
+      "concrete",
+      "blocks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "grassy_cobblestone",
+    "name": "Grassy Cobblestone",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/grassy_cobblestone",
+    "creator": "Dario Barresi, Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/grassy_cobblestone/color.jpg",
+      "surfaces/grassy_cobblestone/normal.jpg",
+      "surfaces/grassy_cobblestone/arm.jpg"
+    ],
+    "bytes": 1138887,
+    "tags": [
+      "natural",
+      "sand",
+      "outdoor",
+      "floor",
+      "cobblestone",
+      "ground",
+      "dirt",
+      "rock",
+      "grass",
+      "dirty",
+      "path",
+      "trampled",
+      "pathway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_floor",
+    "name": "Gravel Floor",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravel_floor",
+    "creator": "Jenelle van Heerden, Matterfield",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_floor/color.jpg",
+      "surfaces/gravel_floor/normal.jpg",
+      "surfaces/gravel_floor/arm.jpg"
+    ],
+    "bytes": 2015717,
+    "tags": [
+      "outdoor",
+      "gravel",
+      "rough",
+      "uneven",
+      "stones",
+      "gravel",
+      "pathway",
+      "driveway stones",
+      "path",
+      "pebbles",
+      "outdoor flooring",
+      "gravelly ground",
+      "driveway gravel",
+      "coarse"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_floor_02",
+    "name": "Gravel Floor 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravel_floor_02",
+    "creator": "Jenelle van Heerden, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_floor_02/color.jpg",
+      "surfaces/gravel_floor_02/normal.jpg",
+      "surfaces/gravel_floor_02/arm.jpg"
+    ],
+    "bytes": 2041156,
+    "tags": [
+      "floor",
+      "gravel",
+      "rough",
+      "rocks",
+      "gravel",
+      "gravelly",
+      "gravelly ground",
+      "driveway gravel",
+      "driveway",
+      "stones",
+      "coarse",
+      "gray",
+      "driveway stones",
+      "stony"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_floor_04",
+    "name": "Gravel Floor 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravel_floor_04",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_floor_04/color.jpg",
+      "surfaces/gravel_floor_04/normal.jpg",
+      "surfaces/gravel_floor_04/arm.jpg"
+    ],
+    "bytes": 1383404,
+    "tags": [
+      "floor",
+      "gravel",
+      "rough",
+      "uneven",
+      "granular",
+      "gravel",
+      "gravelly",
+      "coarse",
+      "gritty",
+      "gravelly ground",
+      "stones",
+      "rock fragments",
+      "weathered",
+      "ground"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_road",
+    "name": "Gravel Road",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravel_road",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_road/color.jpg",
+      "surfaces/gravel_road/normal.jpg",
+      "surfaces/gravel_road/arm.jpg"
+    ],
+    "bytes": 854356,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "road",
+      "asphalt",
+      "dirty",
+      "man made",
+      "old",
+      "worn",
+      "rough",
+      "aged",
+      "stone",
+      "gravel",
+      "gravelly",
+      "gravelly texture",
+      "road",
+      "gravelly ground",
+      "driveway",
+      "driveway gravel"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_stones",
+    "name": "Gravel Stones",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravel_stones",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_stones/color.jpg",
+      "surfaces/gravel_stones/normal.jpg",
+      "surfaces/gravel_stones/arm.jpg"
+    ],
+    "bytes": 1709760,
+    "tags": [
+      "outdoor",
+      "gravel",
+      "natural",
+      "rough",
+      "uneven",
+      "stones",
+      "gravel",
+      "gritty",
+      "grey",
+      "pebbles",
+      "coarse",
+      "pebbly",
+      "pathway",
+      "driveway",
+      "gravelly"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravelly_sand",
+    "name": "Gravelly Sand",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gravelly_sand",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravelly_sand/color.jpg",
+      "surfaces/gravelly_sand/normal.jpg",
+      "surfaces/gravelly_sand/arm.jpg"
+    ],
+    "bytes": 1579986,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "gravel",
+      "sand",
+      "gravel",
+      "stony",
+      "terrain",
+      "ground",
+      "dirt",
+      "coarse",
+      "debris",
+      "dusty"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gray_rocks",
+    "name": "Gray Rocks",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/gray_rocks",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gray_rocks/color.jpg",
+      "surfaces/gray_rocks/normal.jpg",
+      "surfaces/gray_rocks/arm.jpg"
+    ],
+    "bytes": 1526015,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "rock",
+      "uneven",
+      "rocks",
+      "rocky",
+      "rock",
+      "gray",
+      "rough"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "leaf_scattered_gravel",
+    "name": "Leaf Scattered Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/leaf_scattered_gravel",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/leaf_scattered_gravel/color.jpg",
+      "surfaces/leaf_scattered_gravel/normal.jpg",
+      "surfaces/leaf_scattered_gravel/arm.jpg"
+    ],
+    "bytes": 1750500,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "gravel",
+      "rock",
+      "forest",
+      "nature",
+      "stones",
+      "autumn",
+      "leaves",
+      "stone-fragments",
+      "organic-debris",
+      "organic-debris",
+      "loose pebbles"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "lichen_rock",
+    "name": "Lichen Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/lichen_rock",
+    "creator": "Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/lichen_rock/color.jpg",
+      "surfaces/lichen_rock/normal.jpg",
+      "surfaces/lichen_rock/arm.jpg"
+    ],
+    "bytes": 1531362,
+    "tags": [
+      "rock",
+      "terrain",
+      "natural",
+      "rock",
+      "cliff",
+      "lichen",
+      "moss",
+      "rock face",
+      "boulder",
+      "mossy",
+      "stone",
+      "nature",
+      "rugged"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_01",
+    "name": "Marble Cliff 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_01",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_01/color.jpg",
+      "surfaces/marble_cliff_01/normal.jpg",
+      "surfaces/marble_cliff_01/arm.jpg"
+    ],
+    "bytes": 1173682,
+    "tags": [
+      "natural",
+      "rock",
+      "aerial",
+      "uneven",
+      "weathered",
+      "marble",
+      "cliff",
+      "discolored",
+      "cracked",
+      "fractured",
+      "metamorphic",
+      "fissured",
+      "crag",
+      "cleft",
+      "sedimentary"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_02",
+    "name": "Marble Cliff 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_02/color.jpg",
+      "surfaces/marble_cliff_02/normal.jpg",
+      "surfaces/marble_cliff_02/arm.jpg"
+    ],
+    "bytes": 1732621,
+    "tags": [
+      "natural",
+      "rock",
+      "outdoor",
+      "aerial",
+      "rough",
+      "weathered",
+      "uneven",
+      "rock",
+      "cracked",
+      "sedimentary",
+      "sedimentary",
+      "fissured",
+      "marble",
+      "craggy",
+      "drone",
+      "dusty"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_03",
+    "name": "Marble Cliff 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_03",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_03/color.jpg",
+      "surfaces/marble_cliff_03/normal.jpg",
+      "surfaces/marble_cliff_03/arm.jpg"
+    ],
+    "bytes": 1208160,
+    "tags": [
+      "outdoor",
+      "rock",
+      "natural",
+      "aerial",
+      "rough",
+      "weathered",
+      "uneven",
+      "cliff",
+      "marble",
+      "rock",
+      "craggy",
+      "sedimentary",
+      "fractured",
+      "cracked",
+      "rock wall",
+      "strata"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_04",
+    "name": "Marble Cliff 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_04",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_04/color.jpg",
+      "surfaces/marble_cliff_04/normal.jpg",
+      "surfaces/marble_cliff_04/arm.jpg"
+    ],
+    "bytes": 1409374,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "uneven",
+      "rough",
+      "weathered",
+      "cracked",
+      "rock face",
+      "rock",
+      "cliff",
+      "stratified",
+      "veined",
+      "marble",
+      "geological",
+      "fissured"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_05",
+    "name": "Marble Cliff 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_05",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_05/color.jpg",
+      "surfaces/marble_cliff_05/normal.jpg",
+      "surfaces/marble_cliff_05/arm.jpg"
+    ],
+    "bytes": 1230719,
+    "tags": [
+      "aerial",
+      "rock",
+      "natural",
+      "outdoor",
+      "rough",
+      "weathered",
+      "uneven",
+      "rock",
+      "chipped",
+      "stone",
+      "marble",
+      "striated",
+      "veined",
+      "fractured",
+      "cracked",
+      "cliff"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_cliff_06",
+    "name": "Marble Cliff 06",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_cliff_06",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_cliff_06/color.jpg",
+      "surfaces/marble_cliff_06/normal.jpg",
+      "surfaces/marble_cliff_06/arm.jpg"
+    ],
+    "bytes": 1276834,
+    "tags": [
+      "outdoor",
+      "aerial",
+      "natural",
+      "rock",
+      "rough",
+      "uneven",
+      "rock",
+      "cracked",
+      "stone",
+      "marble",
+      "cliff",
+      "veined",
+      "striations",
+      "rock formation",
+      "geological",
+      "exposed rock"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_rock_01",
+    "name": "Marble Rock 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_rock_01",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_rock_01/color.jpg",
+      "surfaces/marble_rock_01/normal.jpg",
+      "surfaces/marble_rock_01/arm.jpg"
+    ],
+    "bytes": 1182093,
+    "tags": [
+      "outdoor",
+      "rock",
+      "natural",
+      "uneven",
+      "rock",
+      "rock face",
+      "geological",
+      "cracked",
+      "boulder",
+      "craggy",
+      "marble",
+      "veined",
+      "weathered",
+      "striated"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_rock_02",
+    "name": "Marble Rock 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_rock_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_rock_02/color.jpg",
+      "surfaces/marble_rock_02/normal.jpg",
+      "surfaces/marble_rock_02/arm.jpg"
+    ],
+    "bytes": 760914,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "uneven",
+      "rock",
+      "cracked",
+      "weathered",
+      "marble",
+      "craggy",
+      "stone",
+      "rock face",
+      "chipped",
+      "striated",
+      "rugged",
+      "fissured"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "marble_rock_03",
+    "name": "Marble Rock 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/marble_rock_03",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/marble_rock_03/color.jpg",
+      "surfaces/marble_rock_03/normal.jpg",
+      "surfaces/marble_rock_03/arm.jpg"
+    ],
+    "bytes": 1175428,
+    "tags": [
+      "rock",
+      "outdoor",
+      "natural",
+      "uneven",
+      "weathered",
+      "cracked",
+      "worn",
+      "rock face",
+      "rock",
+      "dirty",
+      "marble",
+      "rock formation",
+      "exposed rock",
+      "striated",
+      "craggy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "mossy_cobblestone",
+    "name": "Mossy Cobblestone",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/mossy_cobblestone",
+    "creator": "Sơn Nguyễn",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/mossy_cobblestone/color.jpg",
+      "surfaces/mossy_cobblestone/normal.jpg",
+      "surfaces/mossy_cobblestone/arm.jpg"
+    ],
+    "bytes": 1286302,
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "cobblestone",
+      "weathered",
+      "stone",
+      "earthy",
+      "moss",
+      "cobblestone",
+      "walkway",
+      "stonework",
+      "outdoor flooring",
+      "pathway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "mossy_rock",
+    "name": "Mossy Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/mossy_rock/color.jpg",
+      "surfaces/mossy_rock/normal.jpg",
+      "surfaces/mossy_rock/arm.jpg"
+    ],
+    "bytes": 1446471,
+    "tags": [
+      "rock",
+      "natural",
+      "outdoor",
+      "terrain",
+      "rough",
+      "moss",
+      "rock face",
+      "cracked",
+      "lichen",
+      "striations",
+      "striated",
+      "mosscovered",
+      "mossy",
+      "uneven",
+      "rock"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "multicolored_pebble_floor",
+    "name": "Multicolored Pebble Floor",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/multicolored_pebble_floor",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/multicolored_pebble_floor/color.jpg",
+      "surfaces/multicolored_pebble_floor/normal.jpg",
+      "surfaces/multicolored_pebble_floor/arm.jpg"
+    ],
+    "bytes": 1184202,
+    "tags": [
+      "outdoor",
+      "floor",
+      "man made",
+      "cobblestone",
+      "pebble mosaic",
+      "rounded stones",
+      "stone paving",
+      "street",
+      "embedded stones",
+      "natural stone"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "patterned_cobblestone",
+    "name": "Patterned Cobblestone",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/patterned_cobblestone",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/patterned_cobblestone/color.jpg",
+      "surfaces/patterned_cobblestone/normal.jpg",
+      "surfaces/patterned_cobblestone/arm.jpg"
+    ],
+    "bytes": 1335478,
+    "tags": [
+      "man made",
+      "outdoor",
+      "cobblestone",
+      "floor",
+      "brick",
+      "uneven",
+      "weathered",
+      "cobblestone",
+      "walkway",
+      "bricks",
+      "pattern",
+      "pavement",
+      "ground",
+      "pathway",
+      "driveway stones",
+      "pavement patterned",
+      "outdoor"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "patterned_cobblestone_02",
+    "name": "Patterned Cobblestone 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/patterned_cobblestone_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/patterned_cobblestone_02/color.jpg",
+      "surfaces/patterned_cobblestone_02/normal.jpg",
+      "surfaces/patterned_cobblestone_02/arm.jpg"
+    ],
+    "bytes": 1349279,
+    "tags": [
+      "floor",
+      "cobblestone",
+      "weathered",
+      "rough",
+      "cobblestone",
+      "cobblestones",
+      "pattern",
+      "pavement patterned",
+      "patterned",
+      "stones",
+      "stone",
+      "outdoor",
+      "rugged"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "pavement_05",
+    "name": "Pavement 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/pavement_05",
+    "creator": "Jan Burghardt",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/pavement_05/color.jpg",
+      "surfaces/pavement_05/normal.jpg",
+      "surfaces/pavement_05/arm.jpg"
+    ],
+    "bytes": 1178368,
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "brick",
+      "cobblestone",
+      "stones",
+      "path",
+      "floor",
+      "pavement",
+      "sidewalk",
+      "pathway",
+      "cobblestone",
+      "stone",
+      "paving",
+      "brick",
+      "bricks",
+      "walkway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "quarry_wall",
+    "name": "Quarry Wall",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/quarry_wall",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/quarry_wall/color.jpg",
+      "surfaces/quarry_wall/normal.jpg",
+      "surfaces/quarry_wall/arm.jpg"
+    ],
+    "bytes": 1318128,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "rough",
+      "rock face",
+      "wall",
+      "rock",
+      "quarry",
+      "solid",
+      "stonework",
+      "exterior",
+      "mining",
+      "quarrying",
+      "roughhewn",
+      "mining site"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "red_laterite_soil_stones",
+    "name": "Red Laterite Soil Stones",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/red_laterite_soil_stones/color.jpg",
+      "surfaces/red_laterite_soil_stones/normal.jpg",
+      "surfaces/red_laterite_soil_stones/arm.jpg"
+    ],
+    "bytes": 1711619,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "road",
+      "sand",
+      "rough",
+      "red",
+      "laterite",
+      "stones",
+      "ground",
+      "dirt",
+      "pebbles",
+      "rocks",
+      "gravel",
+      "debris",
+      "nature",
+      "pathway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "river_small_rocks",
+    "name": "River Small Rocks",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/river_small_rocks",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/river_small_rocks/color.jpg",
+      "surfaces/river_small_rocks/normal.jpg",
+      "surfaces/river_small_rocks/arm.jpg"
+    ],
+    "bytes": 1682287,
+    "tags": [
+      "terrain",
+      "rock",
+      "natural",
+      "outdoor",
+      "rough",
+      "uneven",
+      "stones",
+      "rock",
+      "pebbles",
+      "river",
+      "pathway",
+      "debris",
+      "scattered",
+      "ground",
+      "broken",
+      "costal"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "road_damaged",
+    "name": "Road Damaged",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/road_damaged",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/road_damaged/color.jpg",
+      "surfaces/road_damaged/normal.jpg",
+      "surfaces/road_damaged/arm.jpg"
+    ],
+    "bytes": 1113768,
+    "tags": [
+      "man made",
+      "road",
+      "asphalt",
+      "rough",
+      "weathered",
+      "uneven",
+      "crumbling",
+      "asphalt",
+      "asphalt road",
+      "dusty",
+      "dirty",
+      "cracked",
+      "damaged",
+      "chipped",
+      "pothole"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "road_damaged_2",
+    "name": "Road Damaged 2",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/road_damaged_2",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/road_damaged_2/color.jpg",
+      "surfaces/road_damaged_2/normal.jpg",
+      "surfaces/road_damaged_2/arm.jpg"
+    ],
+    "bytes": 1185409,
+    "tags": [
+      "road",
+      "asphalt",
+      "man made",
+      "uneven",
+      "rough",
+      "asphalt",
+      "asphalt road",
+      "damaged",
+      "weathered",
+      "damaged",
+      "pothole",
+      "potholes",
+      "deteriorating",
+      "tar",
+      "battered"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "road_damaged_clean",
+    "name": "Road Damaged Clean",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/road_damaged_clean",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/road_damaged_clean/color.jpg",
+      "surfaces/road_damaged_clean/normal.jpg",
+      "surfaces/road_damaged_clean/arm.jpg"
+    ],
+    "bytes": 1070812,
+    "tags": [
+      "asphalt",
+      "outdoor",
+      "man made",
+      "rough",
+      "weathered",
+      "dirty",
+      "dusty",
+      "asphalt",
+      "road",
+      "asphalt road",
+      "pitted",
+      "granular",
+      "tar",
+      "bumpy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_01",
+    "name": "Rock 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_01/color.jpg",
+      "surfaces/rock_01/normal.jpg",
+      "surfaces/rock_01/arm.jpg"
+    ],
+    "bytes": 1285574,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "grey",
+      "smooth",
+      "rock",
+      "stone",
+      "gray",
+      "weathered",
+      "rock face",
+      "solid rock"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_04",
+    "name": "Rock 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_04/color.jpg",
+      "surfaces/rock_04/normal.jpg",
+      "surfaces/rock_04/arm.jpg"
+    ],
+    "bytes": 1676019,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "rough",
+      "uneven",
+      "stone",
+      "bumpy",
+      "rock",
+      "rock formation",
+      "weathered",
+      "dirty",
+      "coarse",
+      "mossy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_05",
+    "name": "Rock 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_05",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_05/color.jpg",
+      "surfaces/rock_05/normal.jpg",
+      "surfaces/rock_05/arm.jpg"
+    ],
+    "bytes": 1429480,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "rough",
+      "uneven",
+      "old",
+      "stone",
+      "geological",
+      "irregular",
+      "rock",
+      "pitted",
+      "rock face"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_06",
+    "name": "Rock 06",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_06",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_06/color.jpg",
+      "surfaces/rock_06/normal.jpg",
+      "surfaces/rock_06/arm.jpg"
+    ],
+    "bytes": 1349702,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "yellow",
+      "cliff",
+      "rough",
+      "rock face",
+      "solid rock",
+      "rock",
+      "striated",
+      "geological",
+      "exposed rock",
+      "uneven",
+      "weathered rock",
+      "striations"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_08",
+    "name": "Rock 08",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_08",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_08/color.jpg",
+      "surfaces/rock_08/normal.jpg",
+      "surfaces/rock_08/arm.jpg"
+    ],
+    "bytes": 1316631,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "rough",
+      "rock face",
+      "bare",
+      "rock",
+      "boulder",
+      "coarse",
+      "geological",
+      "stone",
+      "uneven"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_2",
+    "name": "Rock 2",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_2",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_2/color.jpg",
+      "surfaces/rock_2/normal.jpg",
+      "surfaces/rock_2/arm.jpg"
+    ],
+    "bytes": 1706994,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "rough",
+      "stone",
+      "dirty",
+      "rock face",
+      "rock",
+      "coarse",
+      "geological",
+      "uneven"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_3",
+    "name": "Rock 3",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_3",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_3/color.jpg",
+      "surfaces/rock_3/normal.jpg",
+      "surfaces/rock_3/arm.jpg"
+    ],
+    "bytes": 1709144,
+    "tags": [
+      "rock",
+      "outdoor",
+      "terrain",
+      "natural",
+      "grey",
+      "seaside",
+      "rough",
+      "rock face",
+      "rock",
+      "uneven",
+      "boulder",
+      "mossy",
+      "mossy patches",
+      "eroded",
+      "grunge"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_boulder_cracked",
+    "name": "Rock Boulder Cracked",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_boulder_cracked",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_boulder_cracked/color.jpg",
+      "surfaces/rock_boulder_cracked/normal.jpg",
+      "surfaces/rock_boulder_cracked/arm.jpg"
+    ],
+    "bytes": 1212147,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "rock",
+      "natural",
+      "rough",
+      "weathered",
+      "rock face",
+      "rock",
+      "orange",
+      "cliff",
+      "cave",
+      "stone",
+      "uneven",
+      "eroded"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_boulder_dry",
+    "name": "Rock Boulder Dry",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_boulder_dry",
+    "creator": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_boulder_dry/color.jpg",
+      "surfaces/rock_boulder_dry/normal.jpg",
+      "surfaces/rock_boulder_dry/arm.jpg"
+    ],
+    "bytes": 1062316,
+    "tags": [
+      "rock",
+      "outdoor",
+      "natural",
+      "terrain",
+      "weathered",
+      "chipped",
+      "rocks",
+      "boulder",
+      "stone",
+      "flat",
+      "damaged",
+      "eroded",
+      "cracked",
+      "rough",
+      "uneven"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_embedded_concrete",
+    "name": "Rock Embedded Concrete",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_embedded_concrete",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_embedded_concrete/color.jpg",
+      "surfaces/rock_embedded_concrete/normal.jpg",
+      "surfaces/rock_embedded_concrete/arm.jpg"
+    ],
+    "bytes": 1081575,
+    "tags": [
+      "floor",
+      "man made",
+      "cobblestone",
+      "rocks",
+      "embedded rock",
+      "pebbles",
+      "stone embedded",
+      "embedded pebble",
+      "coarse",
+      "concrete",
+      "rounded pebbles",
+      "rounded rocks",
+      "pebbled surface",
+      "pebble finish ",
+      "bumpy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_embedded_floor",
+    "name": "Rock Embedded Floor",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_embedded_floor",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_embedded_floor/color.jpg",
+      "surfaces/rock_embedded_floor/normal.jpg",
+      "surfaces/rock_embedded_floor/arm.jpg"
+    ],
+    "bytes": 1069907,
+    "tags": [
+      "floor",
+      "rock",
+      "cobblestone",
+      "rough",
+      "uneven",
+      "stone embedded",
+      "embedded rock",
+      "concrete",
+      "embedded pebble",
+      "bumpy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_face",
+    "name": "Rock Face",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_face",
+    "creator": "Greg Zaal, Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_face/color.jpg",
+      "surfaces/rock_face/normal.jpg",
+      "surfaces/rock_face/arm.jpg"
+    ],
+    "bytes": 1028281,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "rock",
+      "terrain",
+      "landscape",
+      "rock face",
+      "solid rock",
+      "cliff",
+      "solid"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_face_03",
+    "name": "Rock Face 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_face_03",
+    "creator": "Dario Barresi, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_face_03/color.jpg",
+      "surfaces/rock_face_03/normal.jpg",
+      "surfaces/rock_face_03/arm.jpg"
+    ],
+    "bytes": 1323034,
+    "tags": [
+      "natural",
+      "terrain",
+      "rock",
+      "outdoor",
+      "rough",
+      "rock",
+      "cliff",
+      "uneven",
+      "weathered",
+      "wall",
+      "cracked",
+      "stone",
+      "rock face",
+      "rugged",
+      "chipped",
+      "eroded"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_face_04",
+    "name": "Rock Face 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_face_04",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_face_04/color.jpg",
+      "surfaces/rock_face_04/normal.jpg",
+      "surfaces/rock_face_04/arm.jpg"
+    ],
+    "bytes": 1281249,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "rough",
+      "uneven",
+      "weathered",
+      "old",
+      "cracked",
+      "chipped",
+      "rock face",
+      "rock",
+      "leaves",
+      "dry leaves",
+      "fallen leaves",
+      "cracks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_ground",
+    "name": "Rock Ground",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_ground",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_ground/color.jpg",
+      "surfaces/rock_ground/normal.jpg",
+      "surfaces/rock_ground/arm.jpg"
+    ],
+    "bytes": 2098198,
+    "tags": [
+      "terrain",
+      "natural",
+      "rock",
+      "outdoor",
+      "gravel",
+      "rough",
+      "broken",
+      "rock",
+      "ground"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_ground_02",
+    "name": "Rock Ground 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_ground_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_ground_02/color.jpg",
+      "surfaces/rock_ground_02/normal.jpg",
+      "surfaces/rock_ground_02/arm.jpg"
+    ],
+    "bytes": 2078471,
+    "tags": [
+      "terrain",
+      "natural",
+      "rock",
+      "outdoor",
+      "rough",
+      "broken",
+      "gravel",
+      "ground",
+      "scattered plants ",
+      "stones",
+      "loose stones",
+      "dirt",
+      "sand",
+      "rocks",
+      "scattered rocks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_pitted_mossy",
+    "name": "Rock Pitted Mossy",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_pitted_mossy",
+    "creator": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_pitted_mossy/color.jpg",
+      "surfaces/rock_pitted_mossy/normal.jpg",
+      "surfaces/rock_pitted_mossy/arm.jpg"
+    ],
+    "bytes": 1453078,
+    "tags": [
+      "outdoor",
+      "rock",
+      "terrain",
+      "natural",
+      "sandstone",
+      "cracked",
+      "weathered",
+      "rock face",
+      "rock",
+      "boulder",
+      "red",
+      "discolored",
+      "eroded",
+      "moss",
+      "stone",
+      "uneven",
+      "rough"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_surface",
+    "name": "Rock Surface",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_surface",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_surface/color.jpg",
+      "surfaces/rock_surface/normal.jpg",
+      "surfaces/rock_surface/arm.jpg"
+    ],
+    "bytes": 1274205,
+    "tags": [
+      "natural",
+      "rock",
+      "rough",
+      "weathered",
+      "discolored",
+      "dirty",
+      "stone",
+      "rock",
+      "boulder",
+      "coarse"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_wall_02",
+    "name": "Rock Wall 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rock_wall_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_wall_02/color.jpg",
+      "surfaces/rock_wall_02/normal.jpg",
+      "surfaces/rock_wall_02/arm.jpg"
+    ],
+    "bytes": 936103,
+    "tags": [
+      "rock",
+      "natural",
+      "terrain",
+      "outdoor",
+      "rough",
+      "rock face",
+      "bare",
+      "rock",
+      "uneven",
+      "rough  ",
+      "discolored",
+      "coastal landscape",
+      "weathered",
+      "eroded",
+      "weather-beaten",
+      "mossy patches"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_01",
+    "name": "Rocks Ground 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_01/color.jpg",
+      "surfaces/rocks_ground_01/normal.jpg",
+      "surfaces/rocks_ground_01/arm.jpg"
+    ],
+    "bytes": 1857755,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rock",
+      "rough",
+      "rock",
+      "cracked",
+      "stones"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_02",
+    "name": "Rocks Ground 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_02/color.jpg",
+      "surfaces/rocks_ground_02/normal.jpg",
+      "surfaces/rocks_ground_02/arm.jpg"
+    ],
+    "bytes": 2101005,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rock",
+      "rough",
+      "mud",
+      "rock",
+      "stones",
+      "uneven",
+      "rocks",
+      "scattered rocks",
+      "gravel",
+      "dirt",
+      "exposed rock",
+      "earthy",
+      "soil"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_03",
+    "name": "Rocks Ground 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_03/color.jpg",
+      "surfaces/rocks_ground_03/normal.jpg",
+      "surfaces/rocks_ground_03/arm.jpg"
+    ],
+    "bytes": 2065892,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rock",
+      "rocks",
+      "rough",
+      "stones",
+      "uneven",
+      "pebbles",
+      "pebbly",
+      "scattered pebbles",
+      "scattered rocks",
+      "gravel",
+      "gravelly",
+      "plant debris"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_04",
+    "name": "Rocks Ground 04",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_04/color.jpg",
+      "surfaces/rocks_ground_04/normal.jpg",
+      "surfaces/rocks_ground_04/arm.jpg"
+    ],
+    "bytes": 1508182,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "rocks",
+      "rough",
+      "smooth",
+      "stones",
+      "gravel",
+      "gravelly",
+      "rock",
+      "rocky",
+      "dirt",
+      "cracks",
+      "crevice"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_05",
+    "name": "Rocks Ground 05",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_05",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_05/color.jpg",
+      "surfaces/rocks_ground_05/normal.jpg",
+      "surfaces/rocks_ground_05/arm.jpg"
+    ],
+    "bytes": 1855438,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "rough",
+      "rock",
+      "gravel",
+      "dirt",
+      "rocky",
+      "soil",
+      "uneven",
+      "stony",
+      "dry",
+      "pebbles",
+      "stones"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_06",
+    "name": "Rocks Ground 06",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocks_ground_06",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_06/color.jpg",
+      "surfaces/rocks_ground_06/normal.jpg",
+      "surfaces/rocks_ground_06/arm.jpg"
+    ],
+    "bytes": 1744760,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "rocks",
+      "rough",
+      "broken",
+      "rock",
+      "uneven",
+      "gravel",
+      "scattered pebbles",
+      "scattered rocks",
+      "coastal",
+      "layered rock"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_gravel",
+    "name": "Rocky Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocky_gravel",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_gravel/color.jpg",
+      "surfaces/rocky_gravel/normal.jpg",
+      "surfaces/rocky_gravel/arm.jpg"
+    ],
+    "bytes": 2015973,
+    "tags": [
+      "outdoor",
+      "floor",
+      "gravel",
+      "dirty",
+      "rough",
+      "stones",
+      "rocks",
+      "gravel",
+      "dirt",
+      "path",
+      "nature",
+      "leaves",
+      "ground",
+      "uneven"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_terrain",
+    "name": "Rocky Terrain",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocky_terrain",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_terrain/color.jpg",
+      "surfaces/rocky_terrain/normal.jpg",
+      "surfaces/rocky_terrain/arm.jpg"
+    ],
+    "bytes": 1193802,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "rock",
+      "aerial",
+      "rock face",
+      "rocky",
+      "solid rock",
+      "nature",
+      "grass",
+      "terrain",
+      "wilderness",
+      "uneven terrain",
+      "mountain",
+      "rugged",
+      "landscape"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_terrain_03",
+    "name": "Rocky Terrain 03",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocky_terrain_03",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_terrain_03/color.jpg",
+      "surfaces/rocky_terrain_03/normal.jpg",
+      "surfaces/rocky_terrain_03/arm.jpg"
+    ],
+    "bytes": 1433043,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "terrain",
+      "rocks",
+      "aerial",
+      "terrain",
+      "landscape",
+      "natural landscape",
+      "nature",
+      "boulders",
+      "landform",
+      "scenic",
+      "uneven terrain",
+      "wilderness",
+      "mountainside"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_trail",
+    "name": "Rocky Trail",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/rocky_trail",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_trail/color.jpg",
+      "surfaces/rocky_trail/normal.jpg",
+      "surfaces/rocky_trail/arm.jpg"
+    ],
+    "bytes": 1831237,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "rough",
+      "uneven",
+      "stones",
+      "rock",
+      "gravel",
+      "chipped",
+      "rocks",
+      "nature",
+      "path",
+      "broken",
+      "cliff"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sandy_gravel",
+    "name": "Sandy Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/sandy_gravel",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sandy_gravel/color.jpg",
+      "surfaces/sandy_gravel/normal.jpg",
+      "surfaces/sandy_gravel/arm.jpg"
+    ],
+    "bytes": 1197664,
+    "tags": [
+      "outdoor",
+      "sand",
+      "gravel",
+      "rough",
+      "weathered",
+      "stones",
+      "sand",
+      "sandy",
+      "gravel",
+      "gravelly ground",
+      "gravelly texture",
+      "gravelly",
+      "gritty",
+      "coarse"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sandy_gravel_02",
+    "name": "Sandy Gravel 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/sandy_gravel_02",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sandy_gravel_02/color.jpg",
+      "surfaces/sandy_gravel_02/normal.jpg",
+      "surfaces/sandy_gravel_02/arm.jpg"
+    ],
+    "bytes": 1348634,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "sand",
+      "gravel",
+      "terrain",
+      "sand",
+      "gravel",
+      "stony",
+      "gravelly",
+      "dusty",
+      "desert",
+      "ground",
+      "pebbles",
+      "debris"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "seaside_rock",
+    "name": "Seaside Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/seaside_rock",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/seaside_rock/color.jpg",
+      "surfaces/seaside_rock/normal.jpg",
+      "surfaces/seaside_rock/arm.jpg"
+    ],
+    "bytes": 1260623,
+    "tags": [
+      "natural",
+      "rock",
+      "rough",
+      "weathered",
+      "seaside",
+      "rock face",
+      "rock",
+      "coastal",
+      "cliff",
+      "shore",
+      "solid rock",
+      "coastal landscape"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "slate_floor_02",
+    "name": "Slate Floor 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/slate_floor_02",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/slate_floor_02/color.jpg",
+      "surfaces/slate_floor_02/normal.jpg",
+      "surfaces/slate_floor_02/arm.jpg"
+    ],
+    "bytes": 590033,
+    "tags": [
+      "floor",
+      "cobblestone",
+      "rock",
+      "old",
+      "weathered",
+      "worn",
+      "slates",
+      "slate",
+      "floor",
+      "vintage",
+      "rustic",
+      "rustic architecture",
+      "natural",
+      "traditional",
+      "stone floor"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "square_cobblestone",
+    "name": "Square Cobblestone",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/square_cobblestone",
+    "creator": "Sơn Nguyễn",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/square_cobblestone/color.jpg",
+      "surfaces/square_cobblestone/normal.jpg",
+      "surfaces/square_cobblestone/arm.jpg"
+    ],
+    "bytes": 1181734,
+    "tags": [
+      "outdoor",
+      "rock",
+      "floor",
+      "man made",
+      "cobblestone",
+      "weathered",
+      "worn",
+      "chipped",
+      "discolored",
+      "grey",
+      "concrete",
+      "cobblestone",
+      "cement",
+      "dry",
+      "dirty",
+      "pavement",
+      "street"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "stone_embedded_concrete",
+    "name": "Stone Embedded Concrete",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/stone_embedded_concrete",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/stone_embedded_concrete/color.jpg",
+      "surfaces/stone_embedded_concrete/normal.jpg",
+      "surfaces/stone_embedded_concrete/arm.jpg"
+    ],
+    "bytes": 1234855,
+    "tags": [
+      "outdoor",
+      "wall",
+      "man made",
+      "cobblestone",
+      "rough",
+      "weathered",
+      "wall",
+      "rock",
+      "concrete",
+      "stone",
+      "stonework",
+      "dungeon",
+      "castle",
+      "stones",
+      "fortress walls",
+      "cement"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "stone_floor",
+    "name": "Stone Floor",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/stone_floor",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/stone_floor/color.jpg",
+      "surfaces/stone_floor/normal.jpg",
+      "surfaces/stone_floor/arm.jpg"
+    ],
+    "bytes": 1162114,
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "rock",
+      "cobblestone",
+      "rough",
+      "old",
+      "uneven",
+      "worn",
+      "brown",
+      "dirty",
+      "dry",
+      "rock",
+      "floor",
+      "pathway",
+      "paving",
+      "stone"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "stone_pathway_02",
+    "name": "Stone Pathway 02",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/stone_pathway_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/stone_pathway_02/color.jpg",
+      "surfaces/stone_pathway_02/normal.jpg",
+      "surfaces/stone_pathway_02/arm.jpg"
+    ],
+    "bytes": 1168431,
+    "tags": [
+      "floor",
+      "outdoor",
+      "cobblestone",
+      "rough",
+      "weathered",
+      "leaves",
+      "fallen leaves",
+      "plant debris",
+      "stones",
+      "cobblestone",
+      "garden walkway",
+      "stone pathway",
+      "path",
+      "cobblestones",
+      "scattered leaves"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "tarred_gravel",
+    "name": "Tarred Gravel",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/tarred_gravel",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/tarred_gravel/color.jpg",
+      "surfaces/tarred_gravel/normal.jpg",
+      "surfaces/tarred_gravel/arm.jpg"
+    ],
+    "bytes": 1224273,
+    "tags": [
+      "asphalt",
+      "gravel",
+      "rough",
+      "weathered",
+      "uneven",
+      "old",
+      "worn",
+      "floor",
+      "tar",
+      "gravel",
+      "stone embedded",
+      "gritty",
+      "coarse",
+      "bumpy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "terrain_red_01",
+    "name": "Terrain Red 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/terrain_red_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/terrain_red_01/color.jpg",
+      "surfaces/terrain_red_01/normal.jpg",
+      "surfaces/terrain_red_01/arm.jpg"
+    ],
+    "bytes": 1531143,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "road",
+      "rock",
+      "gravel",
+      "stones",
+      "rough",
+      "pebbles",
+      "railroad",
+      "pathway",
+      "path"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "tiger_rock",
+    "name": "Tiger Rock",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/tiger_rock",
+    "creator": "Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/tiger_rock/color.jpg",
+      "surfaces/tiger_rock/normal.jpg",
+      "surfaces/tiger_rock/arm.jpg"
+    ],
+    "bytes": 1445939,
+    "tags": [
+      "rock",
+      "terrain",
+      "natural",
+      "outdoor",
+      "cliff",
+      "boulder",
+      "rock face",
+      "cave",
+      "weathered",
+      "landscape",
+      "solid rock",
+      "mountain",
+      "solid",
+      "rugged",
+      "granite"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "worn_asphalt",
+    "name": "Worn Asphalt",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/worn_asphalt/color.jpg",
+      "surfaces/worn_asphalt/normal.jpg",
+      "surfaces/worn_asphalt/arm.jpg"
+    ],
+    "bytes": 1827484,
+    "tags": [
+      "floor",
+      "asphalt",
+      "asphalt",
+      "asphalt road",
+      "petals",
+      "plant debris",
+      "outdoor",
+      "cracked",
+      "driveway",
+      "sticks",
+      "twigs",
+      "leaf litter",
+      "worn",
+      "coarse"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "worn_rock_natural_01",
+    "name": "Worn Rock Natural 01",
+    "type": "Materials",
+    "pack": "05-Stone-and-Streets",
+    "source": "https://polyhaven.com/a/worn_rock_natural_01",
+    "creator": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/worn_rock_natural_01/color.jpg",
+      "surfaces/worn_rock_natural_01/normal.jpg",
+      "surfaces/worn_rock_natural_01/arm.jpg"
+    ],
+    "bytes": 1051386,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "sandstone",
+      "weathered",
+      "yellow",
+      "rock face",
+      "rock",
+      "flat",
+      "brown",
+      "boulder",
+      "cliff",
+      "chipped",
+      "nature",
+      "costal"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  }
+]

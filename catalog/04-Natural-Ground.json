@@ -1,0 +1,3754 @@
+[
+  {
+    "id": "aerial_beach_01",
+    "name": "Aerial Beach 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_beach_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_beach_01/color.jpg",
+      "surfaces/aerial_beach_01/normal.jpg",
+      "surfaces/aerial_beach_01/arm.jpg"
+    ],
+    "bytes": 797663,
+    "tags": [
+      "terrain",
+      "sand",
+      "outdoor",
+      "natural",
+      "aerial",
+      "beach",
+      "wavy",
+      "costal",
+      "ocean",
+      "seaside"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_beach_02",
+    "name": "Aerial Beach 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_beach_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_beach_02/color.jpg",
+      "surfaces/aerial_beach_02/normal.jpg",
+      "surfaces/aerial_beach_02/arm.jpg"
+    ],
+    "bytes": 570924,
+    "tags": [
+      "terrain",
+      "sand",
+      "natural",
+      "outdoor",
+      "aerial",
+      "beach",
+      "flat",
+      "costal",
+      "ocean",
+      "seaside"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_beach_03",
+    "name": "Aerial Beach 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_beach_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_beach_03/color.jpg",
+      "surfaces/aerial_beach_03/normal.jpg",
+      "surfaces/aerial_beach_03/arm.jpg"
+    ],
+    "bytes": 1001543,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "natural",
+      "aerial",
+      "beach",
+      "seaside",
+      "sand",
+      "trampled",
+      "uneven",
+      "brown",
+      "footprints",
+      "costal",
+      "ocean"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_ground_rock",
+    "name": "Aerial Ground Rock",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_ground_rock",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_ground_rock/color.jpg",
+      "surfaces/aerial_ground_rock/normal.jpg",
+      "surfaces/aerial_ground_rock/arm.jpg"
+    ],
+    "bytes": 1137433,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "aerial",
+      "mud",
+      "rocks",
+      "stones",
+      "dirt",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_mud_1",
+    "name": "Aerial Mud 1",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_mud_1",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_mud_1/color.jpg",
+      "surfaces/aerial_mud_1/normal.jpg",
+      "surfaces/aerial_mud_1/arm.jpg"
+    ],
+    "bytes": 1185439,
+    "tags": [
+      "terrain",
+      "road",
+      "outdoor",
+      "natural",
+      "aerial",
+      "mud",
+      "tracks",
+      "tire tracks",
+      "wet soil",
+      "uneven surface",
+      "ruts",
+      "surface depressions"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_sand",
+    "name": "Aerial Sand",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_sand",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_sand/color.jpg",
+      "surfaces/aerial_sand/normal.jpg",
+      "surfaces/aerial_sand/arm.jpg"
+    ],
+    "bytes": 1132767,
+    "tags": [
+      "terrain",
+      "sand",
+      "outdoor",
+      "natural",
+      "aerial",
+      "sand",
+      "costal",
+      "seaside",
+      "ocean",
+      "sea"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "aerial_wood_snips",
+    "name": "Aerial Wood Snips",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/aerial_wood_snips",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/aerial_wood_snips/color.jpg",
+      "surfaces/aerial_wood_snips/normal.jpg",
+      "surfaces/aerial_wood_snips/arm.jpg"
+    ],
+    "bytes": 1750999,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "aerial",
+      "rough",
+      "wood",
+      "mud",
+      "dirt",
+      "wood chips",
+      "wood splinters",
+      "tire tracks",
+      "organic debris",
+      "earth"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_02",
+    "name": "Asphalt 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_02/color.jpg",
+      "surfaces/asphalt_02/normal.jpg",
+      "surfaces/asphalt_02/arm.jpg"
+    ],
+    "bytes": 1748006,
+    "tags": [
+      "terrain",
+      "road",
+      "man made",
+      "outdoor",
+      "floor",
+      "asphalt",
+      "cracked",
+      "flat",
+      "road",
+      "asphalt road",
+      "tarmac road",
+      "gritty",
+      "weathered",
+      "grey",
+      "cracking",
+      "tar",
+      "cracks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "asphalt_snow",
+    "name": "Asphalt Snow",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/asphalt_snow",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/asphalt_snow/color.jpg",
+      "surfaces/asphalt_snow/normal.jpg",
+      "surfaces/asphalt_snow/arm.jpg"
+    ],
+    "bytes": 1633775,
+    "tags": [
+      "outdoor",
+      "man made",
+      "asphalt",
+      "snow",
+      "rough",
+      "asphalt",
+      "road",
+      "snow",
+      "urban",
+      "floor"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_bluegum",
+    "name": "Bark Blue gum",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_bluegum",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_bluegum/color.jpg",
+      "surfaces/bark_bluegum/normal.jpg",
+      "surfaces/bark_bluegum/arm.jpg"
+    ],
+    "bytes": 1199003,
+    "tags": [
+      "bark",
+      "natural",
+      "bark",
+      "tree",
+      "tree bark",
+      "tree bark texture",
+      "tree trunk",
+      "nature",
+      "outdoor",
+      "bluegum",
+      "organic",
+      "environment",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_brown_01",
+    "name": "Bark Brown 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_brown_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_brown_01/color.jpg",
+      "surfaces/bark_brown_01/normal.jpg",
+      "surfaces/bark_brown_01/arm.jpg"
+    ],
+    "bytes": 1702690,
+    "tags": [
+      "wood",
+      "outdoor",
+      "natural",
+      "bark",
+      "bark",
+      "tree",
+      "forest",
+      "knots",
+      "bark grooves",
+      "tree bark",
+      "tree trunk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_brown_02",
+    "name": "Bark Brown 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_brown_02/color.jpg",
+      "surfaces/bark_brown_02/normal.jpg",
+      "surfaces/bark_brown_02/arm.jpg"
+    ],
+    "bytes": 1546402,
+    "tags": [
+      "wood",
+      "outdoor",
+      "natural",
+      "bark",
+      "bark",
+      "tree",
+      "forest",
+      "knots",
+      "wooden knots",
+      "tree trunk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_platanus",
+    "name": "Bark Platanus",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_platanus/color.jpg",
+      "surfaces/bark_platanus/normal.jpg",
+      "surfaces/bark_platanus/arm.jpg"
+    ],
+    "bytes": 1358991,
+    "tags": [
+      "natural",
+      "bark",
+      "bark",
+      "tree bark",
+      "natural",
+      "bark texture",
+      "forestry",
+      "tree",
+      "tree trunk",
+      "tree texture",
+      "platanus",
+      "nature",
+      "organic"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_willow",
+    "name": "Bark Willow",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_willow",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_willow/color.jpg",
+      "surfaces/bark_willow/normal.jpg",
+      "surfaces/bark_willow/arm.jpg"
+    ],
+    "bytes": 1575678,
+    "tags": [
+      "outdoor",
+      "natural",
+      "bark",
+      "wood",
+      "willow",
+      "bark",
+      "tree",
+      "forest",
+      "nature",
+      "brown",
+      "uneven",
+      "sallow",
+      "osier",
+      "old",
+      "wood",
+      "woodland"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "bark_willow_02",
+    "name": "Bark Willow 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/bark_willow_02/color.jpg",
+      "surfaces/bark_willow_02/normal.jpg",
+      "surfaces/bark_willow_02/arm.jpg"
+    ],
+    "bytes": 1672364,
+    "tags": [
+      "outdoor",
+      "natural",
+      "wood",
+      "raw wood",
+      "bark",
+      "rough",
+      "dry",
+      "nature",
+      "tree",
+      "bark",
+      "wood",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "baseball_playground",
+    "name": "Baseball Playground",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/baseball_playground",
+    "creator": "Guillaume Monsergent",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/baseball_playground/color.jpg",
+      "surfaces/baseball_playground/normal.jpg",
+      "surfaces/baseball_playground/arm.jpg"
+    ],
+    "bytes": 943356,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "dirt",
+      "playground",
+      "sand",
+      "baseball",
+      "ground",
+      "brown",
+      "dry",
+      "trampled",
+      "footprints"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud",
+    "name": "Brown Mud",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud/color.jpg",
+      "surfaces/brown_mud/normal.jpg",
+      "surfaces/brown_mud/arm.jpg"
+    ],
+    "bytes": 1375327,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground",
+      "soil",
+      "plant debris",
+      "granular",
+      "organic matter",
+      "earthy",
+      "twigs",
+      "earth"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud_02",
+    "name": "Brown Mud 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud_02/color.jpg",
+      "surfaces/brown_mud_02/normal.jpg",
+      "surfaces/brown_mud_02/arm.jpg"
+    ],
+    "bytes": 1676811,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground",
+      "footprints",
+      "soil",
+      "compact soil",
+      "wet soil",
+      "plant debris",
+      "roots",
+      "sticks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud_03",
+    "name": "Brown Mud 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud_03/color.jpg",
+      "surfaces/brown_mud_03/normal.jpg",
+      "surfaces/brown_mud_03/arm.jpg"
+    ],
+    "bytes": 1582615,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground",
+      "soil",
+      "wet soil",
+      "footprints",
+      "earth",
+      "muddy surface",
+      "wet patches",
+      "mud clumps"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud_dry",
+    "name": "Brown Mud Dry",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud_dry",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud_dry/color.jpg",
+      "surfaces/brown_mud_dry/normal.jpg",
+      "surfaces/brown_mud_dry/arm.jpg"
+    ],
+    "bytes": 2135050,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud_leaves_01",
+    "name": "Brown Mud Leaves 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud_leaves_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud_leaves_01/color.jpg",
+      "surfaces/brown_mud_leaves_01/normal.jpg",
+      "surfaces/brown_mud_leaves_01/arm.jpg"
+    ],
+    "bytes": 1877666,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "grass",
+      "mud",
+      "moss",
+      "stones",
+      "orange",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "brown_mud_rocks_01",
+    "name": "Brown Mud Rocks 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/brown_mud_rocks_01/color.jpg",
+      "surfaces/brown_mud_rocks_01/normal.jpg",
+      "surfaces/brown_mud_rocks_01/arm.jpg"
+    ],
+    "bytes": 2328451,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "gravel",
+      "mud",
+      "moss",
+      "stones",
+      "forest",
+      "rocks",
+      "loose stones",
+      "plants",
+      "weeds",
+      "scattered weeds",
+      "plant debris",
+      "riverbank"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "burned_ground_01",
+    "name": "Burned Ground 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/burned_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/burned_ground_01/color.jpg",
+      "surfaces/burned_ground_01/normal.jpg",
+      "surfaces/burned_ground_01/arm.jpg"
+    ],
+    "bytes": 1758552,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "mud",
+      "burned",
+      "fire",
+      "dirt",
+      "ash",
+      "plant debris",
+      "plant litter",
+      "leaves",
+      "dry leaves",
+      "dry grass",
+      "gravel",
+      "gravelly"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "chinese_cedar_bark",
+    "name": "Chinese Cedar Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/chinese_cedar_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/chinese_cedar_bark/color.jpg",
+      "surfaces/chinese_cedar_bark/normal.jpg",
+      "surfaces/chinese_cedar_bark/arm.jpg"
+    ],
+    "bytes": 1056387,
+    "tags": [
+      "natural",
+      "bark",
+      "rough",
+      "tree",
+      "tree bark",
+      "tree trunk",
+      "nature",
+      "trunk",
+      "bark texture",
+      "cedar bark",
+      "chinese cedar"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "chinese_hackberry_bark",
+    "name": "Chinese Hackberry Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/chinese_hackberry_bark/color.jpg",
+      "surfaces/chinese_hackberry_bark/normal.jpg",
+      "surfaces/chinese_hackberry_bark/arm.jpg"
+    ],
+    "bytes": 1806233,
+    "tags": [
+      "natural",
+      "bark",
+      "bark",
+      "chinese",
+      "chinese hackberry",
+      "tree trunk",
+      "forestry",
+      "trunk",
+      "tree bark texture",
+      "tree texture",
+      "natural",
+      "tree bark",
+      "organic",
+      "tree"
+    ],
+    "resolution": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "id": "coast_land_rocks_01",
+    "name": "Coast Land Rocks 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/coast_land_rocks_01",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_land_rocks_01/color.jpg",
+      "surfaces/coast_land_rocks_01/normal.jpg",
+      "surfaces/coast_land_rocks_01/arm.jpg"
+    ],
+    "bytes": 1408754,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "aerial",
+      "sand",
+      "rough",
+      "uneven",
+      "stones",
+      "moss",
+      "rock",
+      "dirt",
+      "cracked",
+      "seaside",
+      "ocean",
+      "costal",
+      "rocks",
+      "brown"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_01",
+    "name": "Coast Sand 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/coast_sand_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_01/color.jpg",
+      "surfaces/coast_sand_01/normal.jpg",
+      "surfaces/coast_sand_01/arm.jpg"
+    ],
+    "bytes": 1280047,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "natural",
+      "aerial",
+      "beach",
+      "costal",
+      "ocean",
+      "seaside",
+      "sand",
+      "brown",
+      "rough",
+      "gravel",
+      "damp",
+      "dirt",
+      "stones"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_02",
+    "name": "Coast Sand 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/coast_sand_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_02/color.jpg",
+      "surfaces/coast_sand_02/normal.jpg",
+      "surfaces/coast_sand_02/arm.jpg"
+    ],
+    "bytes": 1248956,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "natural",
+      "aerial",
+      "beach",
+      "sand",
+      "seaside",
+      "rough",
+      "coastal",
+      "ocean",
+      "uneven",
+      "stones",
+      "brown",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coast_sand_04",
+    "name": "Coast Sand 04",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/coast_sand_04",
+    "creator": "Rob Tuytel, Dario Barresi",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coast_sand_04/color.jpg",
+      "surfaces/coast_sand_04/normal.jpg",
+      "surfaces/coast_sand_04/arm.jpg"
+    ],
+    "bytes": 1566583,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "natural",
+      "stones",
+      "pebbles",
+      "sand",
+      "coastal",
+      "coast",
+      "dirt",
+      "ocean",
+      "beach",
+      "seaside",
+      "brown",
+      "gravel",
+      "debris"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "coral_mud_01",
+    "name": "Coral Mud 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/coral_mud_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/coral_mud_01/color.jpg",
+      "surfaces/coral_mud_01/normal.jpg",
+      "surfaces/coral_mud_01/arm.jpg"
+    ],
+    "bytes": 1907043,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "road",
+      "natural",
+      "coral",
+      "ground",
+      "costal",
+      "stones",
+      "gravel",
+      "gravelly",
+      "coastal sediment",
+      "rock fragments",
+      "coastline",
+      "ocean",
+      "exposed seabed"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "cracked_red_ground",
+    "name": "Cracked Red Ground",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/cracked_red_ground",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/cracked_red_ground/color.jpg",
+      "surfaces/cracked_red_ground/normal.jpg",
+      "surfaces/cracked_red_ground/arm.jpg"
+    ],
+    "bytes": 1123661,
+    "tags": [
+      "outdoor",
+      "natural",
+      "dirty",
+      "floor",
+      "sand",
+      "rough",
+      "uneven",
+      "old",
+      "weathered",
+      "worn",
+      "cracked",
+      "brown",
+      "dirty",
+      "stones",
+      "dry",
+      "ground",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "damp_beach_sand",
+    "name": "Damp Beach Sand",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/damp_beach_sand",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/damp_beach_sand/color.jpg",
+      "surfaces/damp_beach_sand/normal.jpg",
+      "surfaces/damp_beach_sand/arm.jpg"
+    ],
+    "bytes": 747158,
+    "tags": [
+      "outdoor",
+      "natural",
+      "wet",
+      "beach",
+      "sandy",
+      "sandy beach",
+      "compact soil",
+      "beach sediment",
+      "gritty",
+      "pitted",
+      "imprinted"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dense_sand",
+    "name": "Dense Sand",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dense_sand",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dense_sand/color.jpg",
+      "surfaces/dense_sand/normal.jpg",
+      "surfaces/dense_sand/arm.jpg"
+    ],
+    "bytes": 980312,
+    "tags": [
+      "outdoor",
+      "sand",
+      "natural",
+      "rough",
+      "sand",
+      "sandy",
+      "sandpit",
+      "granular",
+      "coarse",
+      "gritty",
+      "compact",
+      "footprints",
+      "tan"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dirt_aerial_02",
+    "name": "Dirt Aerial 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dirt_aerial_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dirt_aerial_02/color.jpg",
+      "surfaces/dirt_aerial_02/normal.jpg",
+      "surfaces/dirt_aerial_02/arm.jpg"
+    ],
+    "bytes": 1002920,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "sand",
+      "natural",
+      "aerial",
+      "mud",
+      "rough",
+      "soil",
+      "erosion",
+      "compacted",
+      "tracks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dirt_aerial_03",
+    "name": "Dirt Aerial 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dirt_aerial_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dirt_aerial_03/color.jpg",
+      "surfaces/dirt_aerial_03/normal.jpg",
+      "surfaces/dirt_aerial_03/arm.jpg"
+    ],
+    "bytes": 554700,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "sand",
+      "natural",
+      "aerial",
+      "mud",
+      "gravel",
+      "stones",
+      "dry",
+      "organic",
+      "ground",
+      "rock fragments"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dirt_floor",
+    "name": "Dirt Floor",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dirt_floor",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dirt_floor/color.jpg",
+      "surfaces/dirt_floor/normal.jpg",
+      "surfaces/dirt_floor/arm.jpg"
+    ],
+    "bytes": 1239762,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "dirt",
+      "ground",
+      "brown",
+      "nature",
+      "uneven",
+      "mud",
+      "debris",
+      "forest",
+      "pathway",
+      "woodland"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_decay_leaves",
+    "name": "Dry Decay Leaves",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dry_decay_leaves",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_decay_leaves/color.jpg",
+      "surfaces/dry_decay_leaves/normal.jpg",
+      "surfaces/dry_decay_leaves/arm.jpg"
+    ],
+    "bytes": 1230079,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "leaves",
+      "forest",
+      "dry",
+      "sticks",
+      "winter",
+      "dead grass",
+      "twigs",
+      "nature",
+      "leaf litter",
+      "organic"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_ground_01",
+    "name": "Dry Ground 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dry_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_ground_01/color.jpg",
+      "surfaces/dry_ground_01/normal.jpg",
+      "surfaces/dry_ground_01/arm.jpg"
+    ],
+    "bytes": 1129985,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "dry",
+      "sand",
+      "mud",
+      "cracked",
+      "desert",
+      "baked",
+      "rough",
+      "fissured",
+      "baked earth",
+      "compact",
+      "brittle",
+      "parched"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_ground_rocks",
+    "name": "Dry Ground Rocks",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_ground_rocks/color.jpg",
+      "surfaces/dry_ground_rocks/normal.jpg",
+      "surfaces/dry_ground_rocks/arm.jpg"
+    ],
+    "bytes": 1838325,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "mud",
+      "rocks",
+      "cracked",
+      "ground",
+      "dry",
+      "parched",
+      "soil",
+      "dirt",
+      "stones",
+      "rough",
+      "stony"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "dry_mud_field_001",
+    "name": "Dry Mud Field 001",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/dry_mud_field_001",
+    "creator": "Rob Tuytel, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/dry_mud_field_001/color.jpg",
+      "surfaces/dry_mud_field_001/normal.jpg",
+      "surfaces/dry_mud_field_001/arm.jpg"
+    ],
+    "bytes": 1499332,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "road",
+      "mud",
+      "dry",
+      "uneven",
+      "dirt",
+      "farm",
+      "ground",
+      "rough",
+      "brown"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "eucalyptus_bark",
+    "name": "Eucalyptus Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/eucalyptus_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/eucalyptus_bark/color.jpg",
+      "surfaces/eucalyptus_bark/normal.jpg",
+      "surfaces/eucalyptus_bark/arm.jpg"
+    ],
+    "bytes": 1411071,
+    "tags": [
+      "bark",
+      "natural",
+      "outdoor",
+      "rough",
+      "weathered",
+      "uneven",
+      "moss",
+      "lichen",
+      "bark",
+      "tree",
+      "tree bark",
+      "eucalyptus",
+      "trunk",
+      "mossy",
+      "flaky"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "farm_soil",
+    "name": "Farm Soil",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/farm_soil/color.jpg",
+      "surfaces/farm_soil/normal.jpg",
+      "surfaces/farm_soil/arm.jpg"
+    ],
+    "bytes": 1611279,
+    "tags": [
+      "floor",
+      "natural",
+      "dirty",
+      "uneven",
+      "sand",
+      "sandy",
+      "dusty",
+      "ploughed",
+      "soil",
+      "earth",
+      "ground",
+      "granulated",
+      "cloddy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "fever_tree_bark",
+    "name": "Fever Tree Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/fever_tree_bark",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/fever_tree_bark/color.jpg",
+      "surfaces/fever_tree_bark/normal.jpg",
+      "surfaces/fever_tree_bark/arm.jpg"
+    ],
+    "bytes": 1044420,
+    "tags": [
+      "outdoor",
+      "natural",
+      "rough",
+      "uneven",
+      "bark",
+      "tree",
+      "tree bark",
+      "grooved",
+      "wrinkled",
+      "nature",
+      "organic",
+      "forestry",
+      "bark texture",
+      "tree trunk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "floor_pebbles_01",
+    "name": "Floor Pebbles 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/floor_pebbles_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/floor_pebbles_01/color.jpg",
+      "surfaces/floor_pebbles_01/normal.jpg",
+      "surfaces/floor_pebbles_01/arm.jpg"
+    ],
+    "bytes": 1706484,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "pebbles",
+      "pathway",
+      "stones",
+      "walkway",
+      "driveway stones",
+      "stony",
+      "pebbly",
+      "gravelly",
+      "driveway gravel",
+      "scattered pebbles",
+      "loose stones"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "flower_scattered_dirt",
+    "name": "Flower Scattered Dirt",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/flower_scattered_dirt",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/flower_scattered_dirt/color.jpg",
+      "surfaces/flower_scattered_dirt/normal.jpg",
+      "surfaces/flower_scattered_dirt/arm.jpg"
+    ],
+    "bytes": 1395482,
+    "tags": [
+      "floor",
+      "outdoor",
+      "natural",
+      "sand",
+      "dirt",
+      "dirty",
+      "ground",
+      "petals",
+      "sand",
+      "flowers",
+      "jacaranda",
+      "scattered",
+      "earth",
+      "soil",
+      "scattered flowers",
+      "scattered petals"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_floor",
+    "name": "Forest Floor",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_floor",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_floor/color.jpg",
+      "surfaces/forest_floor/normal.jpg",
+      "surfaces/forest_floor/arm.jpg"
+    ],
+    "bytes": 1823485,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "leaves",
+      "autumn",
+      "forest",
+      "dirt",
+      "nature",
+      "dry",
+      "mud",
+      "debris",
+      "pathway",
+      "twigs",
+      "yellow"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forrest_ground_01",
+    "name": "Forest Ground 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forrest_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forrest_ground_01/color.jpg",
+      "surfaces/forrest_ground_01/normal.jpg",
+      "surfaces/forrest_ground_01/arm.jpg"
+    ],
+    "bytes": 2043277,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "grass",
+      "twigs",
+      "forest",
+      "leaves",
+      "sticks",
+      "foliage",
+      "dead grass",
+      "plant litter",
+      "underbrush",
+      "underbrush",
+      "organic",
+      "dry grass"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forrest_ground_03",
+    "name": "Forest Ground 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forrest_ground_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forrest_ground_03/color.jpg",
+      "surfaces/forrest_ground_03/normal.jpg",
+      "surfaces/forrest_ground_03/arm.jpg"
+    ],
+    "bytes": 2156750,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "pine",
+      "needles",
+      "forest",
+      "plant debris",
+      "dirt soil",
+      "leaf litter",
+      "twigs",
+      "fallen leaves",
+      "ground cover",
+      "fallen pine needles",
+      "dry grass"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_ground_05",
+    "name": "Forest Ground 05",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_ground_05",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_ground_05/color.jpg",
+      "surfaces/forest_ground_05/normal.jpg",
+      "surfaces/forest_ground_05/arm.jpg"
+    ],
+    "bytes": 1154220,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "sand",
+      "rough",
+      "uneven",
+      "dirt",
+      "soil",
+      "compact soil",
+      "scattered rocks",
+      "scattered leaves",
+      "forest debris",
+      "organic matter",
+      "leaf litter",
+      "forest floor",
+      "earthy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_ground_06",
+    "name": "Forest Ground 06",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_ground_06",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_ground_06/color.jpg",
+      "surfaces/forest_ground_06/normal.jpg",
+      "surfaces/forest_ground_06/arm.jpg"
+    ],
+    "bytes": 1619861,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "floor",
+      "dirt",
+      "dirty",
+      "soil",
+      "compact soil",
+      "loose earth",
+      "scattered leaves",
+      "forest soil",
+      "forest",
+      "scattered rocks",
+      "forest debris",
+      "pathway",
+      "dry soil"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_leaves_02",
+    "name": "Forest Leaves 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_leaves_02/color.jpg",
+      "surfaces/forest_leaves_02/normal.jpg",
+      "surfaces/forest_leaves_02/arm.jpg"
+    ],
+    "bytes": 1804027,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "moss",
+      "sticks",
+      "leaves",
+      "twigs",
+      "autumn",
+      "mossy",
+      "mosscovered",
+      "mossy patches",
+      "forest floor",
+      "fallen leaves",
+      "leaf litter",
+      "organic"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_leaves_03",
+    "name": "Forest Leaves 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_leaves_03",
+    "creator": "Rob Tuytel, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_leaves_03/color.jpg",
+      "surfaces/forest_leaves_03/normal.jpg",
+      "surfaces/forest_leaves_03/arm.jpg"
+    ],
+    "bytes": 1772267,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "leaves",
+      "autumn",
+      "dry",
+      "nature",
+      "forest",
+      "ground",
+      "cover",
+      "dirt",
+      "debris",
+      "brown",
+      "yellow",
+      "green"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forest_leaves_04",
+    "name": "Forest Leaves 04",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forest_leaves_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forest_leaves_04/color.jpg",
+      "surfaces/forest_leaves_04/normal.jpg",
+      "surfaces/forest_leaves_04/arm.jpg"
+    ],
+    "bytes": 1840811,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "leaves",
+      "nature",
+      "ground",
+      "dirt",
+      "debris",
+      "dry",
+      "autumn",
+      "sticks",
+      "twigs",
+      "brown"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "forrest_sand_01",
+    "name": "Forest Sand 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/forrest_sand_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/forrest_sand_01/color.jpg",
+      "surfaces/forrest_sand_01/normal.jpg",
+      "surfaces/forrest_sand_01/arm.jpg"
+    ],
+    "bytes": 1768151,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "sand",
+      "sand",
+      "pine",
+      "needles",
+      "forest",
+      "plant debris",
+      "plant litter",
+      "soil",
+      "organic matter",
+      "granular",
+      "twigs",
+      "sticks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "grass_ground",
+    "name": "Grass Ground",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/grass_ground/color.jpg",
+      "surfaces/grass_ground/normal.jpg",
+      "surfaces/grass_ground/arm.jpg"
+    ],
+    "bytes": 1429389,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "dirty",
+      "grass",
+      "dry grass",
+      "dirt",
+      "root",
+      "dead grass",
+      "turf",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "grass_path_2",
+    "name": "Grass Path 2",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/grass_path_2",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/grass_path_2/color.jpg",
+      "surfaces/grass_path_2/normal.jpg",
+      "surfaces/grass_path_2/arm.jpg"
+    ],
+    "bytes": 1441780,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "grass",
+      "pathway",
+      "path",
+      "ground",
+      "stones",
+      "sidewalk",
+      "rural",
+      "farm"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "grass_path_3",
+    "name": "Grass Path 3",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/grass_path_3",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/grass_path_3/color.jpg",
+      "surfaces/grass_path_3/normal.jpg",
+      "surfaces/grass_path_3/arm.jpg"
+    ],
+    "bytes": 1541461,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "grass",
+      "pathway",
+      "path",
+      "ground",
+      "stones",
+      "sidewalk",
+      "rural",
+      "farm"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "gravel_ground_01",
+    "name": "Gravel Ground 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/gravel_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/gravel_ground_01/color.jpg",
+      "surfaces/gravel_ground_01/normal.jpg",
+      "surfaces/gravel_ground_01/arm.jpg"
+    ],
+    "bytes": 1807238,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "gravel",
+      "pathway",
+      "path",
+      "stones",
+      "ground",
+      "sidewalk",
+      "rural",
+      "farm"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "ground_grey",
+    "name": "Ground Grey",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/ground_grey",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/ground_grey/color.jpg",
+      "surfaces/ground_grey/normal.jpg",
+      "surfaces/ground_grey/arm.jpg"
+    ],
+    "bytes": 1406660,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "road",
+      "gravel",
+      "grey",
+      "gravelly",
+      "rough",
+      "uneven",
+      "coarse",
+      "concrete"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "japanese_camphor_bark",
+    "name": "Japanese Camphor Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/japanese_camphor_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/japanese_camphor_bark/color.jpg",
+      "surfaces/japanese_camphor_bark/normal.jpg",
+      "surfaces/japanese_camphor_bark/arm.jpg"
+    ],
+    "bytes": 1640578,
+    "tags": [
+      "natural",
+      "bark",
+      "bark",
+      "tree",
+      "tree bark",
+      "japanese",
+      "forest",
+      "organic",
+      "tree trunk",
+      "forestry",
+      "environment",
+      "bark texture"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "japanese_cedar_bark",
+    "name": "Japanese Cedar Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/japanese_cedar_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/japanese_cedar_bark/color.jpg",
+      "surfaces/japanese_cedar_bark/normal.jpg",
+      "surfaces/japanese_cedar_bark/arm.jpg"
+    ],
+    "bytes": 2275560,
+    "tags": [
+      "outdoor",
+      "natural",
+      "bark",
+      "bark",
+      "tree",
+      "tree bark",
+      "nature",
+      "bark texture",
+      "natural",
+      "forestry",
+      "japanese",
+      "cedar bark",
+      "cedar",
+      "organic"
+    ],
+    "resolution": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "id": "japanese_hackberry_bark",
+    "name": "Japanese Hackberry Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/japanese_hackberry_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/japanese_hackberry_bark/color.jpg",
+      "surfaces/japanese_hackberry_bark/normal.jpg",
+      "surfaces/japanese_hackberry_bark/arm.jpg"
+    ],
+    "bytes": 1414063,
+    "tags": [
+      "outdoor",
+      "bark",
+      "natural",
+      "wood",
+      "tree",
+      "bark",
+      "forest",
+      "natural",
+      "tree bark",
+      "tree trunk",
+      "organic",
+      "moss",
+      "nature"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "japanese_sycamore",
+    "name": "Japanese Sycamore",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/japanese_sycamore",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/japanese_sycamore/color.jpg",
+      "surfaces/japanese_sycamore/normal.jpg",
+      "surfaces/japanese_sycamore/arm.jpg"
+    ],
+    "bytes": 1697935,
+    "tags": [
+      "outdoor",
+      "natural",
+      "bark",
+      "wood",
+      "dry",
+      "tree",
+      "bark",
+      "wood",
+      "nature",
+      "forest",
+      "wooden",
+      "non square"
+    ],
+    "resolution": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "id": "japanese_zelkova_bark",
+    "name": "Japanese Zelkova Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/japanese_zelkova_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/japanese_zelkova_bark/color.jpg",
+      "surfaces/japanese_zelkova_bark/normal.jpg",
+      "surfaces/japanese_zelkova_bark/arm.jpg"
+    ],
+    "bytes": 1243355,
+    "tags": [
+      "natural",
+      "bark",
+      "wood",
+      "japanese",
+      "bark",
+      "tree bark",
+      "tree",
+      "tree trunk",
+      "natural",
+      "environment",
+      "bark texture",
+      "organic",
+      "forestry",
+      "trunk"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "jolcham_oak_bark_01",
+    "name": "Jolcham Oak Bark 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/jolcham_oak_bark_01",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/jolcham_oak_bark_01/color.jpg",
+      "surfaces/jolcham_oak_bark_01/normal.jpg",
+      "surfaces/jolcham_oak_bark_01/arm.jpg"
+    ],
+    "bytes": 3250041,
+    "tags": [
+      "outdoor",
+      "natural",
+      "bark",
+      "rough",
+      "weathered",
+      "uneven",
+      "moss",
+      "mossy",
+      "mosscovered",
+      "bark",
+      "tree",
+      "tree bark",
+      "organic",
+      "fissured",
+      "bark texture"
+    ],
+    "resolution": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "id": "knotted_pine_bark",
+    "name": "Knotted Pine Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/knotted_pine_bark",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/knotted_pine_bark/color.jpg",
+      "surfaces/knotted_pine_bark/normal.jpg",
+      "surfaces/knotted_pine_bark/arm.jpg"
+    ],
+    "bytes": 1475045,
+    "tags": [
+      "bark",
+      "natural",
+      "bark",
+      "tree",
+      "tree bark",
+      "tree trunk",
+      "pine",
+      "knotty pine",
+      "pine bark ",
+      "tree bark texture",
+      "organic",
+      "environment",
+      "natural",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "large_pebbles",
+    "name": "Large Pebbles",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/large_pebbles",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/large_pebbles/color.jpg",
+      "surfaces/large_pebbles/normal.jpg",
+      "surfaces/large_pebbles/arm.jpg"
+    ],
+    "bytes": 1007455,
+    "tags": [
+      "outdoor",
+      "natural",
+      "man made",
+      "road",
+      "old",
+      "worn",
+      "dirty",
+      "pebbles",
+      "large",
+      "sidewalk",
+      "parking",
+      "stones",
+      "rocks",
+      "gravel",
+      "garden walkway",
+      "driveway"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "leaves_forest_ground",
+    "name": "Leaves Forest Ground",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/leaves_forest_ground",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/leaves_forest_ground/color.jpg",
+      "surfaces/leaves_forest_ground/normal.jpg",
+      "surfaces/leaves_forest_ground/arm.jpg"
+    ],
+    "bytes": 1794941,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "dirt",
+      "forest",
+      "leaves",
+      "twigs",
+      "yellow",
+      "green",
+      "sticks",
+      "autumn",
+      "nature",
+      "brown"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "low_tide_rocks",
+    "name": "Low Tide Rocks",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/low_tide_rocks",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/low_tide_rocks/color.jpg",
+      "surfaces/low_tide_rocks/normal.jpg",
+      "surfaces/low_tide_rocks/arm.jpg"
+    ],
+    "bytes": 2092250,
+    "tags": [
+      "floor",
+      "outdoor",
+      "natural",
+      "sand",
+      "rocks",
+      "scattered rocks",
+      "pebbles",
+      "wet",
+      "wet ground",
+      "low tide",
+      "granular",
+      "scattered pebbles",
+      "riverbank",
+      "pebbly",
+      "small stones",
+      "river sediment"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "metasequoia_bark",
+    "name": "Metasequoia Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/metasequoia_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/metasequoia_bark/color.jpg",
+      "surfaces/metasequoia_bark/normal.jpg",
+      "surfaces/metasequoia_bark/arm.jpg"
+    ],
+    "bytes": 1263410,
+    "tags": [
+      "natural",
+      "bark",
+      "bark",
+      "tree bark",
+      "natural",
+      "bark texture",
+      "forestry",
+      "tree",
+      "tree trunk",
+      "tree texture",
+      "nature",
+      "organic",
+      "metasequoia"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "mud_cracked_dry_03",
+    "name": "Mud Cracked Dry 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/mud_cracked_dry_03",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/mud_cracked_dry_03/color.jpg",
+      "surfaces/mud_cracked_dry_03/normal.jpg",
+      "surfaces/mud_cracked_dry_03/arm.jpg"
+    ],
+    "bytes": 1562833,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "dry",
+      "mud",
+      "sand",
+      "uneven",
+      "ground",
+      "cracked",
+      "cracks",
+      "nature"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "mud_cracked_dry_riverbed_002",
+    "name": "Mud Cracked Dry Riverbed 002",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/mud_cracked_dry_riverbed_002",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/mud_cracked_dry_riverbed_002/color.jpg",
+      "surfaces/mud_cracked_dry_riverbed_002/normal.jpg",
+      "surfaces/mud_cracked_dry_riverbed_002/arm.jpg"
+    ],
+    "bytes": 1491914,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "weathered",
+      "cracked",
+      "rough",
+      "ground",
+      "dry",
+      "uneven",
+      "mud",
+      "cracks",
+      "nature",
+      "flaked",
+      "lake"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "mud_forest",
+    "name": "Mud Forest",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/mud_forest",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/mud_forest/color.jpg",
+      "surfaces/mud_forest/normal.jpg",
+      "surfaces/mud_forest/arm.jpg"
+    ],
+    "bytes": 1597293,
+    "tags": [
+      "outdoor",
+      "floor",
+      "natural",
+      "dirty",
+      "brown",
+      "ground",
+      "dirty",
+      "leaves",
+      "mud",
+      "forest",
+      "sticks"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "muddy_tracks",
+    "name": "Muddy Tracks",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/muddy_tracks",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/muddy_tracks/color.jpg",
+      "surfaces/muddy_tracks/normal.jpg",
+      "surfaces/muddy_tracks/arm.jpg"
+    ],
+    "bytes": 1414781,
+    "tags": [
+      "floor",
+      "natural",
+      "outdoor",
+      "sand",
+      "dirty",
+      "mud",
+      "muddy surface",
+      "tracks",
+      "tire tracks",
+      "wet",
+      "organic",
+      "outdoor",
+      "earth",
+      "dirty",
+      "earthy",
+      "loose earth",
+      "soil"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "palm_bark",
+    "name": "Palm Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/palm_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/palm_bark/color.jpg",
+      "surfaces/palm_bark/normal.jpg",
+      "surfaces/palm_bark/arm.jpg"
+    ],
+    "bytes": 1255923,
+    "tags": [
+      "natural",
+      "bark",
+      "tree",
+      "tree bark",
+      "tree trunk",
+      "palm",
+      "bark texture",
+      "natural",
+      "environment",
+      "tropical",
+      "bark",
+      "trunk",
+      "forestry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "palm_tree_bark",
+    "name": "Palm Tree Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/palm_tree_bark",
+    "creator": "Dimitrios Savva, Rico Cilliers",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/palm_tree_bark/color.jpg",
+      "surfaces/palm_tree_bark/normal.jpg",
+      "surfaces/palm_tree_bark/arm.jpg"
+    ],
+    "bytes": 2250241,
+    "tags": [
+      "outdoor",
+      "bark",
+      "wood",
+      "natural",
+      "seaside",
+      "palm",
+      "tree",
+      "bark",
+      "damaged",
+      "forest",
+      "tropical",
+      "nature"
+    ],
+    "resolution": [
+      1024,
+      2048
+    ]
+  },
+  {
+    "id": "park_dirt",
+    "name": "Park Dirt",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/park_dirt",
+    "creator": "Christopher Melani",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/park_dirt/color.jpg",
+      "surfaces/park_dirt/normal.jpg",
+      "surfaces/park_dirt/arm.jpg"
+    ],
+    "bytes": 1639398,
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "sand",
+      "park",
+      "dirt",
+      "leaves",
+      "twigs",
+      "debris",
+      "seaside",
+      "ground",
+      "damp",
+      "pathway",
+      "autumn",
+      "nature"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "park_sand",
+    "name": "Park Sand",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/park_sand",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/park_sand/color.jpg",
+      "surfaces/park_sand/normal.jpg",
+      "surfaces/park_sand/arm.jpg"
+    ],
+    "bytes": 1124787,
+    "tags": [
+      "outdoor",
+      "natural",
+      "sand",
+      "brown",
+      "ground",
+      "sand",
+      "trampled",
+      "tracks",
+      "park"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "pebble_ground_01",
+    "name": "Pebble Ground 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/pebble_ground_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/pebble_ground_01/color.jpg",
+      "surfaces/pebble_ground_01/normal.jpg",
+      "surfaces/pebble_ground_01/arm.jpg"
+    ],
+    "bytes": 1279291,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "road",
+      "pebble",
+      "stones",
+      "even",
+      "pebbles",
+      "pebbly",
+      "sticks",
+      "scattered pebbles",
+      "small stones",
+      "dirt",
+      "plant litter",
+      "dry leaves"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "pine_bark",
+    "name": "Pine Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/pine_bark/color.jpg",
+      "surfaces/pine_bark/normal.jpg",
+      "surfaces/pine_bark/arm.jpg"
+    ],
+    "bytes": 1319102,
+    "tags": [
+      "natural",
+      "bark",
+      "wood",
+      "rough",
+      "weathered",
+      "bark",
+      "tree",
+      "tree bark",
+      "pine",
+      "organic"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "raked_dirt",
+    "name": "Raked Dirt",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/raked_dirt",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/raked_dirt/color.jpg",
+      "surfaces/raked_dirt/normal.jpg",
+      "surfaces/raked_dirt/arm.jpg"
+    ],
+    "bytes": 1218979,
+    "tags": [
+      "outdoor",
+      "natural",
+      "dirty",
+      "floor",
+      "brown",
+      "nature",
+      "ground",
+      "sand",
+      "leaves",
+      "dirt",
+      "floor",
+      "dirty"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "red_dirt_mud_01",
+    "name": "Red Dirt Mud 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/red_dirt_mud_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/red_dirt_mud_01/color.jpg",
+      "surfaces/red_dirt_mud_01/normal.jpg",
+      "surfaces/red_dirt_mud_01/arm.jpg"
+    ],
+    "bytes": 2116081,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "gravel",
+      "mud",
+      "dirt",
+      "rough",
+      "pathway",
+      "path",
+      "road",
+      "village"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "red_mud_stones",
+    "name": "Red Mud Stones",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/red_mud_stones",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/red_mud_stones/color.jpg",
+      "surfaces/red_mud_stones/normal.jpg",
+      "surfaces/red_mud_stones/arm.jpg"
+    ],
+    "bytes": 1882596,
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "mud",
+      "dirt",
+      "flat",
+      "dry",
+      "rocks",
+      "compact soil",
+      "organic debris",
+      "roots",
+      "gothic",
+      "soil",
+      "cracked",
+      "earthy"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rock_path",
+    "name": "Rock Path",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/rock_path",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rock_path/color.jpg",
+      "surfaces/rock_path/normal.jpg",
+      "surfaces/rock_path/arm.jpg"
+    ],
+    "bytes": 1463163,
+    "tags": [
+      "natural",
+      "outdoor",
+      "floor",
+      "rough",
+      "weathered",
+      "leaves",
+      "rocks",
+      "rocky",
+      "grass",
+      "path",
+      "pathway",
+      "exterior",
+      "dirt",
+      "stony",
+      "trail"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_08",
+    "name": "Rocks Ground 08",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/rocks_ground_08",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_08/color.jpg",
+      "surfaces/rocks_ground_08/normal.jpg",
+      "surfaces/rocks_ground_08/arm.jpg"
+    ],
+    "bytes": 2112688,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "rough",
+      "dry",
+      "damp",
+      "dirt",
+      "rocks",
+      "scattered rocks",
+      "muddy surface",
+      "footprints",
+      "gritty",
+      "organic",
+      "outdoor"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocks_ground_09",
+    "name": "Rocks Ground 09",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/rocks_ground_09",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocks_ground_09/color.jpg",
+      "surfaces/rocks_ground_09/normal.jpg",
+      "surfaces/rocks_ground_09/arm.jpg"
+    ],
+    "bytes": 1845808,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rough",
+      "rock",
+      "stones",
+      "broken",
+      "gravel",
+      "gravelly",
+      "scattered pebbles",
+      "scattered rocks",
+      "stony",
+      "gravelly ground",
+      "rocks",
+      "rock fragments"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_terrain_02",
+    "name": "Rocky Terrain 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/rocky_terrain_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_terrain_02/color.jpg",
+      "surfaces/rocky_terrain_02/normal.jpg",
+      "surfaces/rocky_terrain_02/arm.jpg"
+    ],
+    "bytes": 1025565,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "aerial",
+      "rocky",
+      "terrain",
+      "uneven terrain",
+      "grass",
+      "drone",
+      "landscape",
+      "nature",
+      "nature",
+      "boulders",
+      "wilderness",
+      "scenic",
+      "mountain"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "rocky_trail_02",
+    "name": "Rocky Trail 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/rocky_trail_02",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/rocky_trail_02/color.jpg",
+      "surfaces/rocky_trail_02/normal.jpg",
+      "surfaces/rocky_trail_02/arm.jpg"
+    ],
+    "bytes": 1617928,
+    "tags": [
+      "outdoor",
+      "natural",
+      "dirty",
+      "sand",
+      "floor",
+      "stones",
+      "earthy",
+      "rugged",
+      "rough",
+      "terrain",
+      "gravelly",
+      "pathway",
+      "gritty",
+      "dusty",
+      "rocky",
+      "outdoors",
+      "dirt"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "roots",
+    "name": "Roots",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/roots",
+    "creator": "Dario Barresi, Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/roots/color.jpg",
+      "surfaces/roots/normal.jpg",
+      "surfaces/roots/arm.jpg"
+    ],
+    "bytes": 1513856,
+    "tags": [
+      "outdoor",
+      "natural",
+      "floor",
+      "uneven",
+      "old",
+      "weathered",
+      "brown",
+      "dirty",
+      "ground",
+      "dry",
+      "nature",
+      "dirt",
+      "tree",
+      "forest"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sakura_bark",
+    "name": "Sakura Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/sakura_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sakura_bark/color.jpg",
+      "surfaces/sakura_bark/normal.jpg",
+      "surfaces/sakura_bark/arm.jpg"
+    ],
+    "bytes": 1451394,
+    "tags": [
+      "outdoor",
+      "bark",
+      "natural",
+      "wood",
+      "rough",
+      "bark",
+      "tree",
+      "tree bark",
+      "nature",
+      "japanese",
+      "trunk",
+      "wood",
+      "natural",
+      "bark texture",
+      "tree trunk",
+      "forestry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sand_01",
+    "name": "Sand 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/sand_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sand_01/color.jpg",
+      "surfaces/sand_01/normal.jpg",
+      "surfaces/sand_01/arm.jpg"
+    ],
+    "bytes": 1126203,
+    "tags": [
+      "terrain",
+      "sand",
+      "outdoor",
+      "natural",
+      "sand",
+      "uneven",
+      "trampled",
+      "clay",
+      "plaster",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sandstone_cracks",
+    "name": "Sandstone Cracks",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sandstone_cracks/color.jpg",
+      "surfaces/sandstone_cracks/normal.jpg",
+      "surfaces/sandstone_cracks/arm.jpg"
+    ],
+    "bytes": 1699997,
+    "tags": [
+      "wall",
+      "floor",
+      "natural",
+      "man made",
+      "outdoor",
+      "road",
+      "terrain",
+      "rough",
+      "dirt",
+      "ground",
+      "sandstone",
+      "cracked",
+      "plaster"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "shell_floor_01",
+    "name": "Shell Floor 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/shell_floor_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/shell_floor_01/color.jpg",
+      "surfaces/shell_floor_01/normal.jpg",
+      "surfaces/shell_floor_01/arm.jpg"
+    ],
+    "bytes": 1856084,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "shells",
+      "seaside",
+      "uneven",
+      "rough",
+      "broken shells",
+      "gravel",
+      "gravelly",
+      "gravelly ground",
+      "marine debris",
+      "coastal",
+      "organic debris",
+      "beach"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_01",
+    "name": "Snow 01",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_01",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_01/color.jpg",
+      "surfaces/snow_01/normal.jpg",
+      "surfaces/snow_01/arm.jpg"
+    ],
+    "bytes": 1330370,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "snow",
+      "snow",
+      "rough",
+      "uneven",
+      "footprints",
+      "powdery",
+      "trail",
+      "snowfield"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_02",
+    "name": "Snow 02",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_02",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_02/color.jpg",
+      "surfaces/snow_02/normal.jpg",
+      "surfaces/snow_02/arm.jpg"
+    ],
+    "bytes": 958059,
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "snow",
+      "snow",
+      "uneven",
+      "smooth",
+      "powdery",
+      "frosty",
+      "snowfield",
+      "soft",
+      "wintery"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_03",
+    "name": "Snow 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_03/color.jpg",
+      "surfaces/snow_03/normal.jpg",
+      "surfaces/snow_03/arm.jpg"
+    ],
+    "bytes": 1733441,
+    "tags": [
+      "terrain",
+      "natural",
+      "snow",
+      "dirty",
+      "outdoor",
+      "snow",
+      "uneven",
+      "rough",
+      "trampled",
+      "mud"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_04",
+    "name": "Snow 04",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_04",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_04/color.jpg",
+      "surfaces/snow_04/normal.jpg",
+      "surfaces/snow_04/arm.jpg"
+    ],
+    "bytes": 1746294,
+    "tags": [
+      "terrain",
+      "snow",
+      "outdoor",
+      "natural",
+      "dirty",
+      "snow",
+      "mud",
+      "field",
+      "uneven",
+      "rough"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_05",
+    "name": "Snow 05",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_05",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_05/color.jpg",
+      "surfaces/snow_05/normal.jpg",
+      "surfaces/snow_05/arm.jpg"
+    ],
+    "bytes": 1602544,
+    "tags": [
+      "terrain",
+      "snow",
+      "outdoor",
+      "dirty",
+      "road",
+      "snow",
+      "mud",
+      "uneven",
+      "rough"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_field_aerial",
+    "name": "Snow Field Aerial",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_field_aerial",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_field_aerial/color.jpg",
+      "surfaces/snow_field_aerial/normal.jpg",
+      "surfaces/snow_field_aerial/arm.jpg"
+    ],
+    "bytes": 1411849,
+    "tags": [
+      "terrain",
+      "snow",
+      "outdoor",
+      "dirty",
+      "natural",
+      "aerial",
+      "snow",
+      "mud",
+      "field",
+      "uneven"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "snow_floor",
+    "name": "Snow Floor",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/snow_floor",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/snow_floor/color.jpg",
+      "surfaces/snow_floor/normal.jpg",
+      "surfaces/snow_floor/arm.jpg"
+    ],
+    "bytes": 1221191,
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "snow",
+      "asphalt",
+      "rough",
+      "snow",
+      "floor",
+      "asphalt"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "sparse_grass",
+    "name": "Sparse Grass",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "creator": "Amal Kumar",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/sparse_grass/color.jpg",
+      "surfaces/sparse_grass/normal.jpg",
+      "surfaces/sparse_grass/arm.jpg"
+    ],
+    "bytes": 1651427,
+    "tags": [
+      "floor",
+      "natural",
+      "grass",
+      "nature",
+      "sparse",
+      "roots",
+      "root",
+      "vegetation",
+      "greenery",
+      "landscape",
+      "soil",
+      "environment",
+      "dirt",
+      "plants"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "stadium_limestone_gravel_floor",
+    "name": "Stadium Limestone Gravel Floor",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/stadium_limestone_gravel_floor/color.jpg",
+      "surfaces/stadium_limestone_gravel_floor/normal.jpg",
+      "surfaces/stadium_limestone_gravel_floor/arm.jpg"
+    ],
+    "bytes": 1513937,
+    "tags": [
+      "outdoor",
+      "floor",
+      "natural",
+      "dirty",
+      "gravel",
+      "stones",
+      "rough",
+      "gravelly",
+      "uneven",
+      "stony",
+      "limestone",
+      "crushed stone",
+      "rocks",
+      "dirt",
+      "rock",
+      "gravelly ground"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "stony_dirt_path",
+    "name": "Stony Dirt Path",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/stony_dirt_path",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/stony_dirt_path/color.jpg",
+      "surfaces/stony_dirt_path/normal.jpg",
+      "surfaces/stony_dirt_path/arm.jpg"
+    ],
+    "bytes": 1741241,
+    "tags": [
+      "dirty",
+      "floor",
+      "outdoor",
+      "natural",
+      "brown",
+      "ground",
+      "leaves",
+      "rocks",
+      "stones",
+      "dirt",
+      "pathway",
+      "path",
+      "forest",
+      "nature",
+      "autumn",
+      "twigs"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "tree_bark_03",
+    "name": "Tree Bark 03",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/tree_bark_03",
+    "creator": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/tree_bark_03/color.jpg",
+      "surfaces/tree_bark_03/normal.jpg",
+      "surfaces/tree_bark_03/arm.jpg"
+    ],
+    "bytes": 1596323,
+    "tags": [
+      "wood",
+      "natural",
+      "outdoor",
+      "bark",
+      "bark",
+      "moss",
+      "rough",
+      "old"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "trident_maple_bark",
+    "name": "Trident Maple Bark",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/trident_maple_bark",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/trident_maple_bark/color.jpg",
+      "surfaces/trident_maple_bark/normal.jpg",
+      "surfaces/trident_maple_bark/arm.jpg"
+    ],
+    "bytes": 1186586,
+    "tags": [
+      "natural",
+      "bark",
+      "tree",
+      "tree bark",
+      "bark",
+      "tree bark texture",
+      "tree trunk",
+      "nature",
+      "botanical",
+      "outdoor",
+      "trident maple",
+      "forest",
+      "organic",
+      "landscape"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "winter_leaves",
+    "name": "Winter Leaves",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/winter_leaves",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/winter_leaves/color.jpg",
+      "surfaces/winter_leaves/normal.jpg",
+      "surfaces/winter_leaves/arm.jpg"
+    ],
+    "bytes": 1718103,
+    "tags": [
+      "outdoor",
+      "floor",
+      "natural",
+      "leaves",
+      "forest",
+      "dry",
+      "sticks",
+      "winter",
+      "dead grass",
+      "twigs",
+      "nature",
+      "leaf litter"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "withered_grass",
+    "name": "Withered Grass",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/withered_grass",
+    "creator": "Charlotte Baglioni",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/withered_grass/color.jpg",
+      "surfaces/withered_grass/normal.jpg",
+      "surfaces/withered_grass/arm.jpg"
+    ],
+    "bytes": 1872526,
+    "tags": [
+      "natural",
+      "outdoor",
+      "floor",
+      "old",
+      "weathered",
+      "grass",
+      "dead grass",
+      "discolored",
+      "driedup",
+      "dry"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "wood_chip_path",
+    "name": "Wood Chip Path",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/wood_chip_path",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/wood_chip_path/color.jpg",
+      "surfaces/wood_chip_path/normal.jpg",
+      "surfaces/wood_chip_path/arm.jpg"
+    ],
+    "bytes": 1658329,
+    "tags": [
+      "outdoor",
+      "terrain",
+      "wood chips",
+      "plant debris",
+      "organic debris",
+      "petals",
+      "pathway",
+      "path",
+      "mulch",
+      "small twigs",
+      "mulch layer"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "wood_chips",
+    "name": "Wood Chips",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/wood_chips",
+    "creator": "eye-candy.xyz",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/wood_chips/color.jpg",
+      "surfaces/wood_chips/normal.jpg",
+      "surfaces/wood_chips/arm.jpg"
+    ],
+    "bytes": 1771579,
+    "tags": [
+      "outdoor",
+      "natural",
+      "raw wood",
+      "wood",
+      "weathered",
+      "wood",
+      "ground",
+      "brown",
+      "nature",
+      "leaves"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "id": "yellow_flower_mulch",
+    "name": "Yellow Flower Mulch",
+    "type": "Materials",
+    "pack": "04-Natural-Ground",
+    "source": "https://polyhaven.com/a/yellow_flower_mulch",
+    "creator": "Dimitrios Savva",
+    "license": "CC0-1.0",
+    "files": [
+      "surfaces/yellow_flower_mulch/color.jpg",
+      "surfaces/yellow_flower_mulch/normal.jpg",
+      "surfaces/yellow_flower_mulch/arm.jpg"
+    ],
+    "bytes": 1764752,
+    "tags": [
+      "floor",
+      "bark",
+      "scattered flowers",
+      "mulch",
+      "plant debris",
+      "floral debris",
+      "scattered petals",
+      "petals",
+      "mulch bed",
+      "bark",
+      "tree bark",
+      "sticks",
+      "leaf litter",
+      "wood chips"
+    ],
+    "resolution": [
+      1024,
+      1024
+    ]
+  }
+]

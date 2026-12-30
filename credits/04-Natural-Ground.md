@@ -1,0 +1,118 @@
+# 04 Natural Ground
+
+110 materials for outdoor scenes. This independent compilation uses [Poly Haven](https://polyhaven.com/license) assets. The downloadable assets are licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Creator and original asset links are listed below and in the accompanying JSON catalog.
+
+Each folder has three JPEGs encoded from 1K source maps. Use color.jpg as sRGB, normal.jpg as a linear OpenGL tangent-space normal map, and arm.jpg as a linear packed map. Red stores ambient occlusion, green roughness, and blue metalness. The source pages offer additional formats and resolutions.
+
+## Credits
+
+- [Aerial Beach 01](https://polyhaven.com/a/aerial_beach_01) by Rob Tuytel
+- [Aerial Beach 02](https://polyhaven.com/a/aerial_beach_02) by Rob Tuytel
+- [Aerial Beach 03](https://polyhaven.com/a/aerial_beach_03) by Rob Tuytel
+- [Aerial Ground Rock](https://polyhaven.com/a/aerial_ground_rock) by Rob Tuytel
+- [Aerial Mud 1](https://polyhaven.com/a/aerial_mud_1) by Rob Tuytel
+- [Aerial Sand](https://polyhaven.com/a/aerial_sand) by Rob Tuytel
+- [Aerial Wood Snips](https://polyhaven.com/a/aerial_wood_snips) by Rob Tuytel
+- [Asphalt 02](https://polyhaven.com/a/asphalt_02) by Rob Tuytel
+- [Asphalt Snow](https://polyhaven.com/a/asphalt_snow) by eye-candy.xyz
+- [Bark Blue gum](https://polyhaven.com/a/bark_bluegum) by Dimitrios Savva
+- [Bark Brown 01](https://polyhaven.com/a/bark_brown_01) by Rob Tuytel
+- [Bark Brown 02](https://polyhaven.com/a/bark_brown_02) by Rob Tuytel
+- [Bark Platanus](https://polyhaven.com/a/bark_platanus) by Dimitrios Savva
+- [Bark Willow](https://polyhaven.com/a/bark_willow) by Dario Barresi, Dimitrios Savva
+- [Bark Willow 02](https://polyhaven.com/a/bark_willow_02) by Charlotte Baglioni
+- [Baseball Playground](https://polyhaven.com/a/baseball_playground) by Guillaume Monsergent
+- [Brown Mud](https://polyhaven.com/a/brown_mud) by Rob Tuytel
+- [Brown Mud 02](https://polyhaven.com/a/brown_mud_02) by Rob Tuytel
+- [Brown Mud 03](https://polyhaven.com/a/brown_mud_03) by Rob Tuytel
+- [Brown Mud Dry](https://polyhaven.com/a/brown_mud_dry) by Rob Tuytel
+- [Brown Mud Leaves 01](https://polyhaven.com/a/brown_mud_leaves_01) by Rob Tuytel
+- [Brown Mud Rocks 01](https://polyhaven.com/a/brown_mud_rocks_01) by Rob Tuytel
+- [Burned Ground 01](https://polyhaven.com/a/burned_ground_01) by Rob Tuytel
+- [Chinese Cedar Bark](https://polyhaven.com/a/chinese_cedar_bark) by Charlotte Baglioni
+- [Chinese Hackberry Bark](https://polyhaven.com/a/chinese_hackberry_bark) by Charlotte Baglioni
+- [Coast Land Rocks 01](https://polyhaven.com/a/coast_land_rocks_01) by Rob Tuytel, Rico Cilliers
+- [Coast Sand 01](https://polyhaven.com/a/coast_sand_01) by Rob Tuytel
+- [Coast Sand 02](https://polyhaven.com/a/coast_sand_02) by Rob Tuytel
+- [Coast Sand 04](https://polyhaven.com/a/coast_sand_04) by Rob Tuytel, Dario Barresi
+- [Coral Mud 01](https://polyhaven.com/a/coral_mud_01) by Rob Tuytel
+- [Cracked Red Ground](https://polyhaven.com/a/cracked_red_ground) by Amal Kumar
+- [Damp Beach Sand](https://polyhaven.com/a/damp_beach_sand) by Dimitrios Savva
+- [Dense Sand](https://polyhaven.com/a/dense_sand) by Dimitrios Savva
+- [Dirt Aerial 02](https://polyhaven.com/a/dirt_aerial_02) by Rob Tuytel
+- [Dirt Aerial 03](https://polyhaven.com/a/dirt_aerial_03) by Rob Tuytel
+- [Dirt Floor](https://polyhaven.com/a/dirt_floor) by eye-candy.xyz
+- [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves) by Amal Kumar
+- [Dry Ground 01](https://polyhaven.com/a/dry_ground_01) by Rob Tuytel
+- [Dry Ground Rocks](https://polyhaven.com/a/dry_ground_rocks) by Rob Tuytel
+- [Dry Mud Field 001](https://polyhaven.com/a/dry_mud_field_001) by Rob Tuytel, Rico Cilliers
+- [Eucalyptus Bark](https://polyhaven.com/a/eucalyptus_bark) by Charlotte Baglioni
+- [Farm Soil](https://polyhaven.com/a/farm_soil) by Amal Kumar
+- [Fever Tree Bark](https://polyhaven.com/a/fever_tree_bark) by Dimitrios Savva
+- [Floor Pebbles 01](https://polyhaven.com/a/floor_pebbles_01) by Rob Tuytel
+- [Flower Scattered Dirt](https://polyhaven.com/a/flower_scattered_dirt) by Dimitrios Savva
+- [Forest Floor](https://polyhaven.com/a/forest_floor) by eye-candy.xyz
+- [Forest Ground 01](https://polyhaven.com/a/forrest_ground_01) by Rob Tuytel
+- [Forest Ground 03](https://polyhaven.com/a/forrest_ground_03) by Rob Tuytel
+- [Forest Ground 05](https://polyhaven.com/a/forest_ground_05) by Charlotte Baglioni
+- [Forest Ground 06](https://polyhaven.com/a/forest_ground_06) by Charlotte Baglioni
+- [Forest Leaves 02](https://polyhaven.com/a/forest_leaves_02) by Rob Tuytel
+- [Forest Leaves 03](https://polyhaven.com/a/forest_leaves_03) by Rob Tuytel, Dimitrios Savva
+- [Forest Leaves 04](https://polyhaven.com/a/forest_leaves_04) by Rob Tuytel
+- [Forest Sand 01](https://polyhaven.com/a/forrest_sand_01) by Rob Tuytel
+- [Grass Ground](https://polyhaven.com/a/grass_ground) by Charlotte Baglioni
+- [Grass Path 2](https://polyhaven.com/a/grass_path_2) by Rob Tuytel
+- [Grass Path 3](https://polyhaven.com/a/grass_path_3) by Rob Tuytel
+- [Gravel Ground 01](https://polyhaven.com/a/gravel_ground_01) by Rob Tuytel
+- [Ground Grey](https://polyhaven.com/a/ground_grey) by Rob Tuytel
+- [Japanese Camphor Bark](https://polyhaven.com/a/japanese_camphor_bark) by Charlotte Baglioni
+- [Japanese Cedar Bark](https://polyhaven.com/a/japanese_cedar_bark) by Charlotte Baglioni
+- [Japanese Hackberry Bark](https://polyhaven.com/a/japanese_hackberry_bark) by Charlotte Baglioni
+- [Japanese Sycamore](https://polyhaven.com/a/japanese_sycamore) by Charlotte Baglioni
+- [Japanese Zelkova Bark](https://polyhaven.com/a/japanese_zelkova_bark) by Charlotte Baglioni
+- [Jolcham Oak Bark 01](https://polyhaven.com/a/jolcham_oak_bark_01) by Charlotte Baglioni
+- [Knotted Pine Bark](https://polyhaven.com/a/knotted_pine_bark) by Dimitrios Savva
+- [Large Pebbles](https://polyhaven.com/a/large_pebbles) by Charlotte Baglioni
+- [Leaves Forest Ground](https://polyhaven.com/a/leaves_forest_ground) by Dario Barresi, Dimitrios Savva
+- [Low Tide Rocks](https://polyhaven.com/a/low_tide_rocks) by Dimitrios Savva
+- [Metasequoia Bark](https://polyhaven.com/a/metasequoia_bark) by Charlotte Baglioni
+- [Mud Cracked Dry 03](https://polyhaven.com/a/mud_cracked_dry_03) by Dario Barresi, Dimitrios Savva
+- [Mud Cracked Dry Riverbed 002](https://polyhaven.com/a/mud_cracked_dry_riverbed_002) by Dario Barresi, Dimitrios Savva
+- [Mud Forest](https://polyhaven.com/a/mud_forest) by eye-candy.xyz
+- [Muddy Tracks](https://polyhaven.com/a/muddy_tracks) by Amal Kumar
+- [Palm Bark](https://polyhaven.com/a/palm_bark) by Charlotte Baglioni
+- [Palm Tree Bark](https://polyhaven.com/a/palm_tree_bark) by Dimitrios Savva, Rico Cilliers
+- [Park Dirt](https://polyhaven.com/a/park_dirt) by Christopher Melani
+- [Park Sand](https://polyhaven.com/a/park_sand) by Amal Kumar
+- [Pebble Ground 01](https://polyhaven.com/a/pebble_ground_01) by Rob Tuytel
+- [Pine Bark](https://polyhaven.com/a/pine_bark) by Dimitrios Savva
+- [Raked Dirt](https://polyhaven.com/a/raked_dirt) by Dario Barresi, Dimitrios Savva
+- [Red Dirt Mud 01](https://polyhaven.com/a/red_dirt_mud_01) by Rob Tuytel
+- [Red Mud Stones](https://polyhaven.com/a/red_mud_stones) by Rob Tuytel
+- [Rock Path](https://polyhaven.com/a/rock_path) by Amal Kumar
+- [Rocks Ground 08](https://polyhaven.com/a/rocks_ground_08) by Rob Tuytel
+- [Rocks Ground 09](https://polyhaven.com/a/rocks_ground_09) by Rob Tuytel
+- [Rocky Terrain 02](https://polyhaven.com/a/rocky_terrain_02) by Amal Kumar
+- [Rocky Trail 02](https://polyhaven.com/a/rocky_trail_02) by Amal Kumar
+- [Roots](https://polyhaven.com/a/roots) by Dario Barresi, Dimitrios Savva
+- [Sakura Bark](https://polyhaven.com/a/sakura_bark) by Charlotte Baglioni
+- [Sand 01](https://polyhaven.com/a/sand_01) by Rob Tuytel
+- [Sandstone Cracks](https://polyhaven.com/a/sandstone_cracks) by Rob Tuytel
+- [Shell Floor 01](https://polyhaven.com/a/shell_floor_01) by Rob Tuytel
+- [Snow 01](https://polyhaven.com/a/snow_01) by Rob Tuytel
+- [Snow 02](https://polyhaven.com/a/snow_02) by Rob Tuytel
+- [Snow 03](https://polyhaven.com/a/snow_03) by Rob Tuytel
+- [Snow 04](https://polyhaven.com/a/snow_04) by Rob Tuytel
+- [Snow 05](https://polyhaven.com/a/snow_05) by Rob Tuytel
+- [Snow Field Aerial](https://polyhaven.com/a/snow_field_aerial) by Rob Tuytel
+- [Snow Floor](https://polyhaven.com/a/snow_floor) by eye-candy.xyz
+- [Sparse Grass](https://polyhaven.com/a/sparse_grass) by Amal Kumar
+- [Stadium Limestone Gravel Floor](https://polyhaven.com/a/stadium_limestone_gravel_floor) by Dimitrios Savva
+- [Stony Dirt Path](https://polyhaven.com/a/stony_dirt_path) by eye-candy.xyz
+- [Tree Bark 03](https://polyhaven.com/a/tree_bark_03) by Rob Tuytel
+- [Trident Maple Bark](https://polyhaven.com/a/trident_maple_bark) by Charlotte Baglioni
+- [Winter Leaves](https://polyhaven.com/a/winter_leaves) by Dimitrios Savva
+- [Withered Grass](https://polyhaven.com/a/withered_grass) by Charlotte Baglioni
+- [Wood Chip Path](https://polyhaven.com/a/wood_chip_path) by Dimitrios Savva
+- [Wood Chips](https://polyhaven.com/a/wood_chips) by eye-candy.xyz
+- [Yellow Flower Mulch](https://polyhaven.com/a/yellow_flower_mulch) by Dimitrios Savva
