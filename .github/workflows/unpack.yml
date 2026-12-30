@@ -1,0 +1,42 @@
+name: Unpack verified assets
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/unpack.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble transferred packs and validate every asset
+        run: |
+          git fetch --depth=1 origin refs/heads/transfer-88bdb942db18
+          test "$(git rev-parse FETCH_HEAD)" = "88bdb942db18c3aaed5bd03a5e3b30396e8aa522"
+          mkdir -p "$RUNNER_TEMP/packs"
+          git archive FETCH_HEAD 'pack-*.zip.*' | tar -xf - -C "$RUNNER_TEMP/packs"
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, io, zipfile, hashlib
+          root = Path(os.environ["RUNNER_TEMP"])/'packs'
+          sums = dict(reversed(s.split()) for f in Path('checksums').glob('*.sha256') for s in f.read_text().splitlines() if s)
+          for start in root.glob('*.zip.001'):
+              data = b''.join(p.read_bytes() for p in sorted(root.glob(start.name[:-3]+'*')))
+              with zipfile.ZipFile(io.BytesIO(data)) as z:
+                  for name in z.namelist():
+                      b = z.read(name)
+                      assert name.startswith('surfaces/') and '..' not in Path(name).parts
+                      assert hashlib.sha256(b).hexdigest() == sums[name]
+                      Path(name).parent.mkdir(parents=True, exist_ok=True)
+                      Path(name).write_bytes(b)
+          print(len(sums), 'files in the checksum manifest')
+          PY
+          cat checksums/*.sha256 | sha256sum --quiet -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add surfaces
+          git commit -m 'Store verified terrain maps as individual assets'
+          git push origin HEAD:main
+          git push --force-with-lease=refs/heads/transfer-88bdb942db18:88bdb942db18c3aaed5bd03a5e3b30396e8aa522 origin :refs/heads/transfer-88bdb942db18
